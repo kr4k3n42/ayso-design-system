@@ -1,0 +1,292 @@
+{
+  "logos": [
+    {
+      "family": "badge",
+      "name": "Full color on Field White",
+      "registered": true,
+      "background": "field-white",
+      "svg": "ayso-badge-rwb-r-on-field-white.svg",
+      "png": "ayso-badge-rwb-r-on-field-white-512.png"
+    },
+    {
+      "family": "badge",
+      "name": "Full color on Field White",
+      "registered": false,
+      "background": "field-white",
+      "svg": "ayso-badge-rwb-on-field-white.svg",
+      "png": "ayso-badge-rwb-on-field-white-512.png"
+    },
+    {
+      "family": "badge",
+      "name": "Full color on transparent",
+      "registered": true,
+      "background": "transparent",
+      "svg": "ayso-badge-rwb-r.svg",
+      "png": "ayso-badge-rwb-r-512.png"
+    },
+    {
+      "family": "badge",
+      "name": "Full color on transparent",
+      "registered": false,
+      "background": "transparent",
+      "svg": "ayso-badge-rwb.svg",
+      "png": "ayso-badge-rwb-512.png"
+    },
+    {
+      "family": "badge",
+      "name": "Full color on White",
+      "registered": true,
+      "background": "white",
+      "svg": "ayso-badge-rwb-r-on-white.svg",
+      "png": "ayso-badge-rwb-r-on-white-512.png"
+    },
+    {
+      "family": "badge",
+      "name": "Full color on White",
+      "registered": false,
+      "background": "white",
+      "svg": "ayso-badge-rwb-on-white.svg",
+      "png": "ayso-badge-rwb-on-white-512.png"
+    },
+    {
+      "family": "badge",
+      "name": "Field White on transparent",
+      "registered": true,
+      "background": "transparent",
+      "svg": "ayso-badge-field-white-r.svg",
+      "png": "ayso-badge-field-white-r-512.png"
+    },
+    {
+      "family": "badge",
+      "name": "Field White on transparent",
+      "registered": false,
+      "background": "transparent",
+      "svg": "ayso-badge-field-white.svg",
+      "png": "ayso-badge-field-white-512.png"
+    },
+    {
+      "family": "badge",
+      "name": "Field White on Black",
+      "registered": true,
+      "background": "black",
+      "svg": "ayso-badge-field-white-r-on-black.svg",
+      "png": "ayso-badge-field-white-r-on-black-512.png"
+    },
+    {
+      "family": "badge",
+      "name": "Field White on Black",
+      "registered": false,
+      "background": "black",
+      "svg": "ayso-badge-field-white-on-black.svg",
+      "png": "ayso-badge-field-white-on-black-512.png"
+    },
+    {
+      "family": "badge",
+      "name": "White on transparent",
+      "registered": true,
+      "background": "transparent",
+      "svg": "ayso-badge-white-r.svg",
+      "png": "ayso-badge-white-r-512.png"
+    },
+    {
+      "family": "badge",
+      "name": "White on transparent",
+      "registered": false,
+      "background": "transparent",
+      "svg": "ayso-badge-white.svg",
+      "png": "ayso-badge-white.png"
+    },
+    {
+      "family": "badge",
+      "name": "White on Black",
+      "registered": true,
+      "background": "black",
+      "svg": "ayso-badge-white-r-on-black.svg",
+      "png": "ayso-badge-white-r-on-black-512.png"
+    },
+    {
+      "family": "badge",
+      "name": "White on Black",
+      "registered": false,
+      "background": "black",
+      "svg": "ayso-badge-white-on-black.svg",
+      "png": "ayso-badge-white-on-black-512.png"
+    },
+    {
+      "family": "badge",
+      "name": "Black on transparent",
+      "registered": true,
+      "background": "transparent",
+      "svg": "ayso-badge-black-r.svg",
+      "png": "ayso-badge-black-r-512.png"
+    },
+    {
+      "family": "badge",
+      "name": "Black on transparent",
+      "registered": false,
+      "background": "transparent",
+      "svg": "ayso-badge-black.svg",
+      "png": "ayso-badge-black-512.png"
+    },
+    {
+      "family": "badge",
+      "name": "Black on Field White",
+      "registered": true,
+      "background": "field-white",
+      "svg": "ayso-badge-black-r-on-field-white.svg",
+      "png": "ayso-badge-black-r-on-field-white-512.png"
+    },
+    {
+      "family": "badge",
+      "name": "Black on Field White",
+      "registered": false,
+      "background": "field-white",
+      "svg": "ayso-badge-black-on-field-white.svg",
+      "png": "ayso-badge-black-on-field-white-512.png"
+    },
+    {
+      "family": "badge",
+      "name": "Black on White",
+      "registered": true,
+      "background": "white",
+      "svg": "ayso-badge-black-r-on-white.svg",
+      "png": "ayso-badge-black-r-on-white-512.png"
+    },
+    {
+      "family": "badge",
+      "name": "Black on White",
+      "registered": false,
+      "background": "white",
+      "svg": "ayso-badge-black-on-white.svg",
+      "png": "ayso-badge-black-on-white-512.png"
+    },
+    {
+      "family": "square",
+      "name": "Heritage Blue with Field White letters",
+      "registered": null,
+      "background": "field-white",
+      "svg": "ayso-square-heritage-blue-on-field-white.svg",
+      "png": "ayso-square-heritage-blue-on-field-white-512.png"
+    },
+    {
+      "family": "square",
+      "name": "Heritage Blue with transparent letters",
+      "registered": null,
+      "background": "transparent",
+      "svg": "ayso-square-heritage-blue.svg",
+      "png": "ayso-square-heritage-blue-512.png"
+    },
+    {
+      "family": "square",
+      "name": "Field White with transparent letters",
+      "registered": null,
+      "background": "transparent",
+      "svg": "ayso-square-field-white.svg",
+      "png": "ayso-square-field-white-512.png"
+    },
+    {
+      "family": "square",
+      "name": "White with transparent letters",
+      "registered": null,
+      "background": "transparent",
+      "svg": "ayso-square-white.svg",
+      "png": "ayso-square-white-512.png"
+    },
+    {
+      "family": "square",
+      "name": "Black with Field White letters",
+      "registered": null,
+      "background": "field-white",
+      "svg": "ayso-square-black-on-field-white.svg",
+      "png": "ayso-square-black-on-field-white-512.png"
+    },
+    {
+      "family": "square",
+      "name": "Black with transparent letters",
+      "registered": null,
+      "background": "transparent",
+      "svg": "ayso-square-black.svg",
+      "png": "ayso-square-black-512.png"
+    },
+    {
+      "family": "square",
+      "name": "Signal Red with Field White letters",
+      "registered": null,
+      "background": "field-white",
+      "svg": "ayso-square-signal-red-on-field-white.svg",
+      "png": "ayso-square-signal-red-on-field-white-512.png"
+    },
+    {
+      "family": "square",
+      "name": "Signal Red with transparent letters",
+      "registered": null,
+      "background": "transparent",
+      "svg": "ayso-square-signal-red.svg",
+      "png": "ayso-square-signal-red-512.png"
+    },
+    {
+      "family": "letters",
+      "name": "Heritage Blue",
+      "registered": null,
+      "background": "transparent",
+      "svg": "ayso-letters-heritage-blue.svg",
+      "png": "ayso-letters-heritage-blue-512.png"
+    },
+    {
+      "family": "letters",
+      "name": "Field White",
+      "registered": null,
+      "background": "transparent",
+      "svg": "ayso-letters-field-white.svg",
+      "png": "ayso-letters-field-white-512.png"
+    },
+    {
+      "family": "letters",
+      "name": "Black",
+      "registered": null,
+      "background": "transparent",
+      "svg": "ayso-letters-black.svg",
+      "png": "ayso-letters-black-512.png"
+    },
+    {
+      "family": "letters",
+      "name": "Signal Red",
+      "registered": null,
+      "background": "transparent",
+      "svg": "ayso-letters-signal-red.svg",
+      "png": "ayso-letters-signal-red-512.png"
+    },
+    {
+      "family": "horizontal",
+      "name": "Heritage Blue",
+      "registered": null,
+      "background": "transparent",
+      "svg": "ayso-horizontal-heritage-blue.svg",
+      "png": "ayso-horizontal-heritage-blue-1824.png"
+    },
+    {
+      "family": "horizontal",
+      "name": "Field White",
+      "registered": null,
+      "background": "transparent",
+      "svg": "ayso-horizontal-field-white.svg",
+      "png": "ayso-horizontal-field-white-1824.png"
+    },
+    {
+      "family": "profile",
+      "name": "Heritage Blue on Field White",
+      "registered": null,
+      "background": "field-white",
+      "png": "ayso-profile-heritage-blue-1024.png",
+      "svg": null
+    },
+    {
+      "family": "profile",
+      "name": "Field White on navy",
+      "registered": null,
+      "background": "navy",
+      "png": "ayso-profile-field-white-1024.png",
+      "svg": null
+    }
+  ]
+}

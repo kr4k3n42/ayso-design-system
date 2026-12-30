@@ -31,7 +31,7 @@ Keep the names in this order without a count. Put the registration symbol in sup
 
 **Write for the person making the decision.** Use Soccer Starts Here! as the family invitation when helpful. Show concrete soccer progress, belonging and a supportive coach. Quality leads and value follows. Keep one clear next step. Avoid hype, guilt, desperation, claims that something is “fun” and labels like “proud AYSO family.” Let the scene convey the feeling. For coaches, show time with a child and a specific contribution. For referees, show how they help players learn the game. Only describe support the Region confirms.
 
-**Use approved artwork.**
+**Use approved artwork.** Consult the [logo library](ASSETS.md) and [file index](logos.json) for actual downloads. Resolve paths relative to the index in the same repository revision. Choose a Badge by registration status and backing. For a circular profile use a padded profile PNG. If the index is unavailable, direct the user to the library or ask for a supplied file. Never claim to have downloaded or inspected a file you could not open.
 
 - Lead family recruitment with AYSO and the place name. Use AYSO Irvine in copy and just Irvine beside the logo. Keep a sponsor credit separate. Use “Local sponsor” in examples.
 - Lead with the Traditional Badge. When the R is unreadable, choose the supplied Badge without it. If the ring is unreadable, choose the Square. For a shallow band, choose the supplied Horizontal AYSO. Preserve stacked AY over SO in the other marks. Never invent a download link or create, trace, retype, outline, distort or recolor a logo.
