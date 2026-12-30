@@ -1,5 +1,12 @@
 # AYSO Design System changes
 
+## Logo library · Unreleased
+
+- Added a [project-based guide](ASSETS.md), [file index](logos.json), paired SVG and PNG downloads and two PNG profile images. The ZIP contains the same individual files, grouped by use.
+- Kept existing filenames. Reconciled the Field White and pure-white Badge backgrounds, corrected black Badge registration variants and removed hidden design layers from public SVG exports.
+- Matched the Square exports to the supplied square artwork, including clean edges and the distinction between transparent and Field White letters. Added stacked Letters and Horizontal AYSO for their designated applications.
+- This change covers distribution exports. Original production masters, approval of uniform applications and deployment of the Brand Hub remain separate.
+
 ## 2.0.0 · Proposed 2027 standards · Unreleased
 
 This review draft builds on [the previous working draft](https://github.com/kr4k3n42/ayso-design-system/pull/1). The version indicates the scope of the proposed changes. Approval and effective date remain open.

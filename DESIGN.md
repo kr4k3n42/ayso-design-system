@@ -159,7 +159,7 @@ Keep the Square crisp and unframed. Do not add outlines, borders, shadows, halos
 
 ### 3E. Files and distribution
 
-Offer **Find a logo** by project, a separate choice by mark and an all-files download when the package has been checked. Prefer PNG for everyday use and SVG for scalable work where supported. Verify the final print or embroidery proof. Use only approved distribution exports.
+Start with [Find a logo](ASSETS.md) or [download the complete library](AYSO-Logos.zip). Prefer PNG for everyday use and SVG for scalable work where supported. Verify the final print or embroidery proof. Use only approved distribution exports.
 
 These links identify files in this repository. They indicate available formats, not production clearance for a new use.
 
@@ -171,7 +171,7 @@ These links identify files in this repository. They indicate available formats, 
 | [Heritage Blue Square with Field White letters](ayso-square-heritage-blue-on-field-white-512.png) | PNG |
 | [Heritage Blue Square with transparent letters](ayso-square-heritage-blue-512.png) · [Field White Square](ayso-square-field-white-512.png) | PNG |
 
-Check the background fill, transparency, colors, edges, symbol and legibility of each export before distribution. Verify a separate approved file exists for the requested format. The Square SVG, standalone Letters and Horizontal AYSO exports are not included in this revision. Ask AYSO Marketing for missing artwork. Never infer an asset URL from a naming convention.
+Check the background fill, transparency, colors, edges, symbol and legibility of each export before distribution. Verify a separate approved file exists for the requested format. See the library for matching Square, AYSO Letters and Horizontal AYSO files. Social profile images include extra space for a circular crop. Ask AYSO Marketing for missing artwork. Never infer an asset URL from a naming convention.
 
 ### 3F. Registered marks
 
@@ -189,7 +189,7 @@ Test at normal screen zoom, on a print proof or on a stitched sample. A single p
 
 ### 3G. File handling
 
-The current repository has Badge SVGs and PNGs plus Square PNGs at the root. Filenames containing `-r` as a separate modifier indicate a registered variant. Test both light and dark modes. A filename alone does not establish visible fill, approval or current availability.
+Use [the file index](logos.json) to locate individual SVG and PNG exports at the repository root. Profile images are PNG only. Filenames containing `-r` as a separate modifier indicate a registered variant. Test both light and dark modes. A filename alone does not establish visible fill, approval or current availability.
 
 ### 3H. Public library
 
@@ -845,7 +845,7 @@ AYSO Marketing’s 2027 direction covers positioning, logo choices, the editoria
 | N11 | Verify nonpartisan and nondiscrimination language. | Governance |
 | N12 | Confirm release approval, version, effective date, distribution links, support contact and rollback plan. | AYSO Marketing |
 
-The registered full-color SVG named `ayso-badge-rwb-r-on-field-white.svg` contains a visible pure-white background fill. Verify it alongside the Field White and transparent variants before including it in a new kit. Do not change the source art or rely on the filename alone.
+When refreshing the library, compare registered and unregistered variants on their intended backgrounds. Check that Field White is #F7F8FA and the pure-white fallback is #FFFFFF. Confirm the symbol is visible at the intended size, the Square has a clean edge and the ZIP matches the individual files. Keep original production masters separate.
 
 ### External Reference Register
 
