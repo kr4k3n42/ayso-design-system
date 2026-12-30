@@ -15,7 +15,7 @@ AYSO Marketing maintains the brand standards and public AI guidance together. Se
 | **Outside Design Partners** | Pull requests only | Recommendations from active engagements, refinements |
 | **AYSO Staff & Volunteers** | Pull requests only | Typo fixes, clarifications, examples |
 
-AYSO Marketing holds final creative and publication authority. Reviewers verify changes in their areas. The repository review steps below apply to the shared standards. Volunteers do not need GitHub or a pull request to personalize an approved template.
+Fred Heim has final creative and publication authority for AYSO Marketing. Program and policy owners verify changes in their areas. The steps below apply to the shared standards. Volunteers do not need GitHub or a pull request to personalize an approved template.
 
 ---
 
@@ -23,7 +23,7 @@ AYSO Marketing holds final creative and publication authority. Reviewers verify 
 
 Not every update is the same. We use three categories.
 
-### Major Revisions (require full brand team review)
+### Major revisions
 
 These affect foundational brand decisions. They typically warrant a version increment and a coordinated rollout.
 
@@ -37,7 +37,7 @@ These affect foundational brand decisions. They typically warrant a version incr
 - Restructuring of the Lock / Canvas / Remix system
 - Safeguarding policy changes (Section 14)
 
-**Process:** Open an issue first to discuss. Once aligned, open a pull request. Requires sign-off from at least two members of AYSO Marketing. Document the change in the version log.
+Open a pull request directly and document the change in the version log. Fred Heim gives final approval for major revisions. A preliminary issue and additional reviewers are optional. Ask for input from Sections, Areas, Regions or subject specialists when useful.
 
 ### Minor Revisions (require single brand-team review)
 
@@ -200,7 +200,7 @@ AYSO Marketing commits to the following review periods.
 
 - **Patches:** Reviewed within 3 business days
 - **Minor revisions:** Reviewed within 7 business days
-- **Major revisions:** Reviewed within 14 business days, with at least one synchronous discussion before approval
+- **Major revisions** are reviewed within 14 business days. Schedule a discussion if needed.
 
 If a pull request hasn't received attention in those windows, ping `brand@ayso.org` directly.
 
@@ -212,7 +212,7 @@ If a pull request is rejected and the contributor disagrees with the decision, t
 
 1. Discuss in the pull request comments. Many disagreements resolve here.
 2. If unresolved, escalate to a synchronous conversation with the AYSO Marketing lead.
-3. AYSO Marketing makes the final brand decision. Use the Canvas guidance in Section 4 for permitted local adaptations.
+3. Fred Heim makes the final brand decision for AYSO Marketing. Use the Canvas guidance in Section 4 for permitted local adaptations.
 
 ---
 
@@ -226,7 +226,7 @@ This repo is for the design system itself. It is not the place for:
 - Player rosters, schedules, or operational data
 - Any personally identifiable information about minors
 
-If you're not sure whether something belongs here, ask in an issue before opening a pull request.
+If the scope is unclear, ask AYSO Marketing or use the pull request discussion. Keep sensitive information out of public discussions.
 
 ---
 
