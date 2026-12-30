@@ -2,7 +2,7 @@
 
 This document describes how to propose, review, and merge changes to the AYSO Design System.
 
-The design system is the canonical source of truth for AYSO's visual brand. It feeds AI design tools, outside design firms, regional commissioners, and the AYSO national team. Changes to this repository propagate everywhere — so we treat updates with intention.
+AYSO Marketing maintains the brand standards and public AI guidance together. Sections, Areas, Regions, staff and partners can suggest improvements. Use the current Blueprint, approved policies and program sources when verifying a change. A pull request is a proposal. A change to these documents alone does not grant rights or approve a campaign.
 
 ---
 
@@ -10,12 +10,12 @@ The design system is the canonical source of truth for AYSO's visual brand. It f
 
 | Role | Permissions | Typical contributions |
 |---|---|---|
-| **AYSO National Brand Team** | Write access, can merge | Major revisions, foundational updates, version releases |
-| **Regional Commissioners** | Pull requests only | Regional accent color submissions, regional mark proposals |
+| **AYSO Marketing** | Write access, can merge | Major revisions, foundational updates, version releases |
+| **Regional Commissioners** | Pull requests only | Local examples, template feedback and usability suggestions |
 | **Outside Design Partners** | Pull requests only | Recommendations from active engagements, refinements |
 | **AYSO Staff & Volunteers** | Pull requests only | Typo fixes, clarifications, examples |
 
-Everyone is welcome to propose changes through pull requests. Only the National Brand Team can approve and merge them.
+Fred Heim has final creative and publication authority for AYSO Marketing. Program and policy owners verify changes in their areas. The steps below apply to the shared standards. Volunteers do not need GitHub or a pull request to personalize an approved template.
 
 ---
 
@@ -23,7 +23,7 @@ Everyone is welcome to propose changes through pull requests. Only the National 
 
 Not every update is the same. We use three categories.
 
-### Major Revisions (require full brand team review)
+### Major revisions
 
 These affect foundational brand decisions. They typically warrant a version increment and a coordinated rollout.
 
@@ -37,7 +37,7 @@ These affect foundational brand decisions. They typically warrant a version incr
 - Restructuring of the Lock / Canvas / Remix system
 - Safeguarding policy changes (Section 14)
 
-**Process:** Open an issue first to discuss. Once aligned, open a pull request. Requires sign-off from at least two members of the National Brand Team. Document the change in the version log.
+Open a pull request directly and document the change in the version log. Fred Heim gives final approval for major revisions. A preliminary issue and additional reviewers are optional. Ask for input from Sections, Areas, Regions or subject specialists when useful.
 
 ### Minor Revisions (require single brand-team review)
 
@@ -52,7 +52,7 @@ These refine, extend, or clarify existing rules without changing foundational de
 - New activation or event guidance
 - Adding examples or illustrations
 
-**Process:** Open a pull request with a clear description. Requires sign-off from one member of the National Brand Team.
+**Process:** Open a pull request with a clear description. Requires sign-off from one member of AYSO Marketing.
 
 ### Patches (lightweight review)
 
@@ -64,7 +64,7 @@ These are corrections that don't change meaning.
 - Formatting cleanup
 - Updating example copy that was already approved
 
-**Process:** Open a pull request. Any National Brand Team member can approve and merge.
+**Process:** Open a pull request. Any AYSO Marketing member can approve and merge.
 
 ---
 
@@ -117,7 +117,7 @@ A good pull request has three things: a clear title, a meaningful description, a
 
 Start with the section affected, then the change in plain language.
 
-- Good: `Section 5B — Add washed lavender as approved regional accent for Region 412`
+- Good: `Section 5E — Clarify how local accents work in registration templates`
 - Good: `Section 10D — Add "First touch, first goal" to approved phrases`
 - Good: `Typo fix in Section 8C grid foundation`
 - Avoid: `Updates`, `Brand changes`, `Misc fixes`
@@ -159,40 +159,20 @@ Reviewers look for:
 
 ---
 
-## Regional Accent Color Submissions
+## Regional identity and special editions
 
-Regional commissioners proposing a regional accent color should open a pull request that adds the color to a new section in `DESIGN.md` titled **"Approved Regional Accent Colors"** (or update the existing section if it exists).
+Keep existing Region badges. Use the community name that families know. Regional colors can fill only the areas an approved template makes editable. No GitHub registration of local colors is necessary.
 
-Each submission must include:
+For a new or substantially redesigned Region badge, request AYSO Marketing review with a final-size proof and the visible Square and badge widths. Check [Section 3](DESIGN.md#3-logo-system). For formal partner pairings include the intended use and confirmed rights through the appropriate review channel. Keep private agreements out of public issues.
 
-- **Region name and number** (e.g., Region 105 — Beverly Hills)
-- **Hex value** (six-digit, with `#`)
-- **Pantone reference** (if available)
-- **Rationale** (one or two sentences explaining the regional connection)
-- **Visual test** (a screenshot or rendered example showing the color used alongside Navy and the AYSO Square Mark)
+AYSO Marketing creates and supplies special editions. Propose the occasion, purpose and usage window without generating or redrawing artwork. Only include approved distribution files in a public change.
 
-Submissions are reviewed for:
-- Compatibility with the national palette (no clashing)
-- Embroidery feasibility (the color reproduces cleanly in thread)
-- Distinctiveness (not too similar to an existing approved regional color)
-- Authenticity (the color genuinely reflects something about the region)
+## Keep the guidance aligned
 
----
-
-## Remix Submissions
-
-Approved Remixes — special-event letterform treatments — are documented in the system as they're approved. To add a new Remix:
-
-1. Generate the Remix variant using the AYSO AI brand configurator (or another tool, with the original AYSO Square Mark as reference).
-2. Open a pull request adding the Remix to Section 4C with:
-   - **Name** (e.g., "Sunset Cup Edition")
-   - **Category** (Heritage Anniversary / Summer Festival / Youth Celebration / Championship — or proposed new category)
-   - **Use case** (which event or moment it serves)
-   - **Visual reference** (image of the Remix applied to the AYSO Square Mark)
-   - **Sunset date** (most Remixes are limited-run; specify when this one stops being usable)
-3. Includes National Brand Team approval before merging.
-
-Approved Remixes become part of the shared AYSO Remix Library — available for other regions to reference and adapt for their own events with appropriate approval.
+- Update the relevant section of [DESIGN.md](DESIGN.md), [AI.md](AI.md) and any affected examples in the same review.
+- Check the relative links and actual assets. Never infer file availability. Verify both human and assistant guidance against the same example.
+- Distinguish accepted brand direction, proposed features and policy checks. Keep unresolved items visible to reviewers.
+- Record the proposed version in [CHANGELOG.md](CHANGELOG.md). Confirm release approval separately.
 
 ---
 
@@ -210,32 +190,17 @@ Each merged pull request that changes substantive content should update the vers
 
 ## Changelog
 
-Significant changes should be logged. We maintain a `CHANGELOG.md` file in the repo root with entries in this format:
-
-```
-## [1.1.0] — 2026-08-15
-### Added
-- Section 5B: New extended palette color "Mountain Sage" (#5C7A66) for fall seasonal use
-- Section 4C: "Founders' Day" Remix category for 60th anniversary events
-
-### Changed
-- Section 6D: Updated body type recommendation from Roboto 300 to Roboto 400 for accessibility
-
-### Fixed
-- Section 11C: Corrected EXTRA program description (was missing "tryout-based" qualifier)
-```
-
-If you don't update the changelog as part of your pull request, a maintainer will do it before merging.
+Use [CHANGELOG.md](CHANGELOG.md) for significant changes. Group entries under Added, Changed and Fixed as appropriate. Mark planned versions unreleased. Record the actual effective date when approved.
 
 ---
 
 ## Review Timing
 
-The National Brand Team commits to:
+AYSO Marketing commits to the following review periods.
 
 - **Patches:** Reviewed within 3 business days
 - **Minor revisions:** Reviewed within 7 business days
-- **Major revisions:** Reviewed within 14 business days, with at least one synchronous discussion before approval
+- **Major revisions** are reviewed within 14 business days. Schedule a discussion if needed.
 
 If a pull request hasn't received attention in those windows, ping `brand@ayso.org` directly.
 
@@ -246,10 +211,8 @@ If a pull request hasn't received attention in those windows, ping `brand@ayso.o
 If a pull request is rejected and the contributor disagrees with the decision, the path forward is:
 
 1. Discuss in the pull request comments. Many disagreements resolve here.
-2. If unresolved, escalate to a synchronous conversation with the National Brand Team lead.
-3. If still unresolved, the National Brand Team's decision is final for the master document. The contributor is welcome to maintain a regional variant within the Canvas system that addresses their concern locally.
-
-The point of a single source of truth is that someone has to be the deciding voice. For brand decisions at AYSO, that's the National Brand Team.
+2. If unresolved, escalate to a synchronous conversation with the AYSO Marketing lead.
+3. Fred Heim makes the final brand decision for AYSO Marketing. Use the Canvas guidance in Section 4 for permitted local adaptations.
 
 ---
 
@@ -263,7 +226,7 @@ This repo is for the design system itself. It is not the place for:
 - Player rosters, schedules, or operational data
 - Any personally identifiable information about minors
 
-If you're not sure whether something belongs here, ask in an issue before opening a pull request.
+If the scope is unclear, ask AYSO Marketing or use the pull request discussion. Keep sensitive information out of public discussions.
 
 ---
 

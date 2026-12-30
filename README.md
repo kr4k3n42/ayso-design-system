@@ -1,37 +1,29 @@
 # AYSO Design System
 
-The working source for AYSO brand design — for human designers, AI tools, and outside vendors.
+**2027 standards · 2.0.0 proposal for review**
 
-**Status:** Version 1.1 working draft. DESIGN.md records confirmed mission, philosophy, logo, and pathway direction alongside unresolved National review items in Appendix C. Merging this document does not approve the remaining flagged policies or production specifications.
+AYSO Marketing maintains this working reference for Regions, designers, partners and AI assistants. The AYSO Blueprint anchors the standards. **Everyone Plays<sup>®</sup>** is the mission. **Soccer Starts Here!** is the invitation to families.
 
-## What's in this repo
+## What are you making?
 
-- **`DESIGN.md`** — The master AYSO Brand Design System. Logo, color, typography, voice, photography, apparel, regional identity, and the Lock/Canvas/Remix system.
-- **`PRODUCT-DESIGN.md`** *(coming soon)* — The companion product design system governing the MyAYSO app, registration software, and digital tools.
+| Task | Start here |
+|---|---|
+| Choose artwork for a flyer, profile, sign or garment | [Logo choices and current files](DESIGN.md#3-logo-system) |
+| Pair a community name or recognize a sponsor | [Local identity and co-branding](DESIGN.md#3c-community-names-and-partners) |
+| Invite families, coaches or referees | [Editorial guidance](DESIGN.md#10-voice-and-copy-direction) |
+| Check a program name or participation claim | [Programs](DESIGN.md#11-program-architecture) and [the Blueprint](DESIGN.md#1a-the-ayso-blueprint) |
+| Use an AI assistant | [Instructions and project brief](AI.md) |
+| Check a piece before sharing | [Ready to share?](DESIGN.md#15b-ready-to-share) |
+| Review planned tools and release checks | [Brand Hub plan](BRAND-HUB.md) |
 
-## Who this is for
+Existing Region badges can stay in use. AYSO Marketing reviews new or substantially redesigned Region badges, formal partner lockups and exceptions. Routine personalization of approved materials stays local.
 
-- **AYSO national brand team** — maintainers and reviewers
-- **Regional commissioners** — reference for regional brand expression
-- **Outside design firms and agencies** — the brand bible
-- **AI design tools** (Claude Design, Stitch, v0, Cursor) — connect this repo to keep output on-brand
-- **The future AYSO AI brand configurator** — reads from this repo
+## Using these files
 
-## How to use with AI tools
+[DESIGN.md](DESIGN.md) is the detailed reference. To use an assistant, provide that file and [AI.md](AI.md) by link, paste or upload. Check that the assistant can read them. A person needs to confirm facts, artwork, translation, accessibility, rights and consent before use. Keep private details out of prompts.
 
-### Claude Design
-Connect this repo during project setup. Claude Design will read DESIGN.md and apply AYSO tokens, type, and rules to every generation in the project.
+The standard Badge and Square examples are at the repository root. Verify the individual file, context and permission before use. Some planned exports are pending review. Original production masters and restricted media stay outside this repository.
 
-### Other AI tools
-Copy the contents of DESIGN.md into the project context or system prompt.
+## Review and release
 
-## Contributing
-
-This document evolves. Propose changes through pull requests. All changes require review by the AYSO national brand team before merging.
-
-For questions: brand@ayso.org
-
-## Versioning
-
-Current version: **1.1 working draft** (November 2, 2026)
-Update cadence: Quarterly review, annual major revision
+See [what changed](CHANGELOG.md), [open verification items](DESIGN.md#review-status) and [how to contribute](CONTRIBUTING). The 2027 proposal updates the standards for review. It does not launch the Hub, adopt a new program name or change existing policy.

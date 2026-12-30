@@ -1,92 +1,64 @@
 # AYSO Brand Design System
 
-**Version:** 1.1 — proposed revision
-**Last updated:** November 2, 2026
-**Status:** Working draft — organizational language supported by supplied AYSO documents; logo and pathway direction confirmed by stakeholder; remaining review items identified inline
-**Format:** DESIGN.md — optimized for AI design tools (Claude Design, Stitch, v0, Cursor, etc.)
-**Companion document:** AYSO Product Design System (governs MyAYSO app and digital product surfaces)
+**2027 standards · 2.0.0 proposal · December 29, 2026**
 
----
+Prepared for AYSO Marketing review. This working draft is the proposed successor to the 2023 guide. Release, program changes, policy approvals and distribution of artwork have separate review steps.
 
-## 0. How to Use This Document
+## 0. How to use this document
 
-### Authority and review status
+| I want to… | Start here |
+|---|---|
+| Find a logo or fit a community name beside it | [Logo choices and spacing](#3-logo-system) |
+| Personalize a template or request a review | [What can change](#creative-review) |
+| Write for families or invite a coach | [Editorial guide](#10-voice-and-copy-direction) |
+| Work with an AI assistant | [Copyable instructions](AI.md) and [review checks](#15-ai-assisted-work) |
+| Build a Hub page | [Interface standard](#brand-hub-interface) and [Hub delivery plan](BRAND-HUB.md) |
 
-The mission, belief, vision, philosophy copy, logo use cases, and pathway labels reflect the supplied AYSO documents and stakeholder direction recorded in Appendix C. Apply them throughout all new creative. Do not substitute older mission language or restore older philosophy lists from legacy materials.
+The AYSO Blueprint governs brand language for people and AI. Current governing documents, program rules, safeguarding policies, agreements and authorized artwork govern their respective uses. Verify exact adopted text before quoting bylaws. Resolve differences with the responsible AYSO owner. Keep review notes out of family copy.
 
-Other changes in this document remain a draft. Blocks labeled **NATIONAL APPROVAL REQUIRED** or **NATIONAL VERIFICATION REQUIRED** identify unresolved matters; they do not establish new AYSO policy. Existing approved governing documents, safeguarding policies, uniform requirements, and authorized artwork take precedence until an authorized replacement is documented. Treat review flags as internal instructions, never as public-facing copy.
+**Brand Global, Activate Local** is the strategy. National recognition gives families confidence in their community program. The familiar place name, people and traditions make it locally loved. Use the same language, access to resources, activations and partner practices throughout.
 
+- **Register A · Institutional** uses precise typography, clear hierarchy and a direct invitation for registration, official communications and recognition.
+- **Register B · Lifestyle** brings wit, heritage and athletic energy to social media, campaigns, events and merchandise.
 
-You are an AI design tool generating creative work for **AYSO — American Youth Soccer Organization**. Read this entire document before generating anything. Apply it to every output. When this document and a user prompt conflict, this document wins for brand-defining decisions (logo, color, type, voice). The user prompt wins for content, layout, and context-specific creative direction.
-
-**The single most important instruction:** AYSO photography and real-world texture do the heavy lifting. Restraint is the brand's superpower. When in doubt, simplify, and let the mark and the people in the photograph carry the composition.
-
-**The system has two registers:**
-- **Register A (Institutional)** — Nike-clean, restrained, confident. National communications, official documents, championships, registration, signage.
-- **Register B (Lifestyle)** — Aviator Nation × modern retro Americana. Fan wear, social, regional events, '64 Heritage Collection, season openers.
-
-Both registers share the same logo, color tokens, and typography. The aesthetic shifts through grading, texture, and layout posture — never through changing the foundation.
-
----
+Use either register or combine them. Keep the identity recognizable. A parent should be able to change a date, use a local photo and share a finished piece without designing it from scratch.
 
 ## 1. Brand at a Glance
 
-**AYSO** (American Youth Soccer Organization) is a volunteer-powered national nonprofit providing community-based soccer. Founded in 1964 in Torrance, California, AYSO brings players, families, and volunteers together through the game.
+AYSO stands for American Youth Soccer Organization. Founded in Torrance, California, in 1964, AYSO brings high-quality recreational soccer to communities across the United States. Use **AYSO** in capitals as one word. Let each place look like itself. A founding story in Southern California does not require a beach motif in Pennsylvania.
 
-**Mission and mantra:** Everyone Plays®.
-**Brand position:** Soccer that belongs to the players, families, and volunteers who make it possible.
+### 1A. The AYSO Blueprint
 
-**Supplied organizational reach:** 400K+ players, 600K+ parents, 90K+ volunteers, 40K+ teams, and 500+ Regions. These figures come from the supplied AYSO Reach graphic. Use “Founded in 1964” rather than a rolling age claim. See Section 1C for the full statistics and their scope.
+| Element | Approved brand language |
+|---|---|
+| We Believe | Communities are stronger when everyone plays soccer. |
+| Our Vision Is | To develop youth through the beautiful game. |
+| The Mission | Everyone Plays<sup>®</sup> |
+| Our Philosophies | Balanced Teams, Open Registration, Positive Coaching, Good Sportsmanship, Player Development |
 
-### 1A. Belief, Vision, Mission, and the Philosophies
+Preserve the names, capitalization and order. Always use **Our Philosophies** without a count. The mission sits above them.
 
-**We believe:** Communities are stronger when everyone plays soccer.
+**Operational Guidelines** describe how the philosophies deliver the mission. Use the approved program guidance for the exact audience. These examples illustrate what a parent can see or ask about.
 
-**Our vision:** To develop youth through the beautiful game of soccer.
+- **Balanced Teams** gives players meaningful competition. Check the current team formation method before describing how teams are balanced. Close scores are never guaranteed.
+- **Open Registration** gives each eligible, registered player a chance to play. Explain space available and the absence of elimination tryouts for Core. Verify the published financial assistance process and current written gender guidance. Selection rules for competitive offerings differ.
+- **Positive Coaching** looks like a coach offering a specific tip and giving a player another chance to try it. Verify local training and support before promising them.
+- **Good Sportsmanship** shows up in how teammates, coaches, referees and families respond to a disputed call or a loss.
+- **Player Development** gives players time to learn and apply skills. The minimum playing time commitment is **50% of the time the player is available**. Check applicable playing rules, eligibility and exceptions before making a program-specific claim.
 
-**Our mission and mantra:** Everyone Plays®.
+### 1B. Brand expression
 
-**Short organizational description:** When everyone plays, we all win. AYSO gives youth opportunities to develop through soccer, guided by our philosophies.
+**Soccer Starts Here!** is the enduring invitation to families. A first season can lead to years of playing, coaching, refereeing or following the game. Show that a family can discover a lifetime of soccer even if a child moves on to another team or sport. Let alumni share what they remember. Verify their accounts and avoid attributing later achievements solely to AYSO.
 
-**Everyone Plays® is AYSO’s mission and mantra.** It is not an item in the philosophy list. Use this wording in place of “Every Child Plays” and the previous mission statement.
+**Play Soccer** is an expressive statement. In approved stacked artwork, the end of PLAY and the beginning of SOCCER reveal AY over SO. Use the supplied design. Keep campaign ideas separate from the mission and the consumer platform.
 
-The philosophies support the mission. Whenever they are listed, preserve these names and this order:
-
-1. Balanced teams
-2. Open registration
-3. Positive coaching
-4. Good sportsmanship
-5. Player development
-
-Refer to them collectively as **“the philosophies.”** Do not attach a quantity to that phrase. Keep Everyone Plays® distinct from the philosophy list.
-
-**Philosophy descriptions:** Use the copy supplied in *AYSO Mission Philosophies short descriptions*. The canonical list uses sentence case and the required order; source descriptions are reproduced below with the same names normalized to that casing.
-
-- **Balanced teams:** AYSO’s Balanced Teams promotes fair, enjoyable competition by working toward teams with similar overall ability. Well-matched competition gives players opportunities to contribute, learn from one another, and take on meaningful challenges. While matchups are never perfect, the goal is a rewarding experience for all players, regardless of the score.
-- **Open registration:** AYSO’s Open Registration welcomes children with different backgrounds, abilities, and levels of soccer experience. Our programs welcome beginners and experienced players alike, giving families a place to start or continue their soccer journey. Some AYSO programs use tryouts, but not being selected for one program doesn’t mean AYSO turns you away. We offer every player a place to play and keep developing.
-- **Positive coaching:** AYSO coach certifications include methodologies for creating a positive experience for players through encouragement, respect, and age-appropriate learning. Coaches help players learn by recognizing effort, offering clear guidance, and treating mistakes as opportunities to improve. A supportive approach gives players room to try new skills, ask questions, and develop confidence.
-- **Good sportsmanship:** AYSO’s Good Sportsmanship promotes mutual respect over a win-at-all-costs attitude. The AYSO community of players, coaches, families, and volunteers shapes the atmosphere on and around the field. Respecting referees, encouraging teammates, treating opponents fairly, and handling wins and losses with perspective are part of that shared responsibility.
-- **Player development:** AYSO’s Player Development pathway helps each player build soccer skills, understanding, and confidence over time. Practices and games offer opportunities to improve technique, make decisions, work with teammates, and learn from experience. Players progress at different rates, so development means recognizing individual effort and growth while offering appropriate challenges. Coaches and families support that progress by valuing learning and enjoyment alongside results, helping players build a lasting connection to the game.
-
-**Source reconciliation:** The Blueprint provides the operating behaviors that support the philosophies. Its general “No tryouts” line must be read alongside the short-description document’s explicit recognition of selection-based programs. For consumer copy, preserve the latter distinction. The team-formation methodology link in the short-description document is a placeholder and must be supplied before publishing a link to it.
-
-**Playing-time commitment:** Everyone Plays® is supported by meaningful participation, including the minimum half-game requirement under AYSO’s applicable playing rules. Use the current program rules for detailed eligibility, substitutions, and exceptions. The mission wording does not replace operational playing-time requirements.
-
-**Program-specific promises:** For Prime (historically Core) recruitment, explain open participation, balanced teams, and the absence of elimination tryouts. Do not turn “no tryouts” or “no cuts” into an organization-wide promise: EXTRA and Alliance have program-specific selection processes.
-
-**Source record:** The supplied Blueprint and short-description document establish the organizational wording used here. The Blueprint’s shorter vision, “To develop youth through the beautiful game,” is consistent with the fuller short-description wording used above. Record a formal adoption/effective date when available; that administrative record is not a blocker to using the direction supplied for this revision.
-
-### 1B. Brand Expression
-
-**Brand is written:** AYSO (one word, all caps, never "AY/SO" or "Ayso")
-
-**Reference brands:** Aviator Nation (lifestyle warmth, modern retro Americana) × Nike (production restraint, athletic discipline, photography-forward storytelling). Both held together by the AYSO heritage badge and a single typography system.
+Lead with confident parenting. Help a parent see a child learning soccer, competing and wanting to come back. Show the coach, the friends and the sidelines that make it happen. AYSO values the development of each child and the quality of their coaching experience. State what fees cover when relevant. Quality comes first and value supports it. Use evidence for any claim to be the first, largest or leading organization.
 
 ---
 
 ### 1C. Reach and Girls’ Soccer
 
-Use the following supplied figures without combining populations or inventing reporting periods.
+Treat these supplied figures as reference material pending verification of source, population and reporting period. Omit unverified figures from public copy.
 
 | Measure | Supplied figure | Scope / source |
 |---|---|---|
@@ -106,397 +78,152 @@ Use the following supplied figures without combining populations or inventing re
 
 **Usage:** Preserve the age 11+ scope on the girls’ player and team figures. Do not present those counts as totals for all girls in AYSO. Do not describe event or game counts as annual without a confirmed timeframe. Treat approximate figures as rounded communications claims, not exact registration totals.
 
-**Girls’ soccer narrative — supplied direction:** AYSO’s commitment to equal opportunity for girls predates Title IX. Its girls’ soccer story connects participation, health, coaching role models, and leadership. Supplied examples include the Cedars-Sinai ACL-injury prevention collaboration, the Women’s Coaching Alliance partnership, and alumni Alex Morgan and Julie Foudy. Use these as support for the broader mission, not as promises of an elite athletic outcome.
+**Girls’ soccer narrative for verification.** AYSO’s commitment to equal opportunity for girls predates Title IX. Its girls’ soccer story connects participation, health, coaching role models, and leadership. Supplied examples include the Cedars-Sinai ACL-injury prevention collaboration, the Women’s Coaching Alliance partnership, and alumni Alex Morgan and Julie Foudy. Use these as support for the broader mission, not as promises of an elite athletic outcome.
 
-**NATIONAL VERIFICATION REQUIRED — remaining evidence:** Add the reporting period and measurement definitions for the supplied reach figures. Confirm current partner names, approved descriptions, and reuse permissions for partnership creative. Before using “the very first national organization” or “industry-leading” as public claims, attach substantiation and approved wording; do not substitute “unparalleled” for measurable evidence.
-
----
-
-## 2. Operating Principles
-
-Every design decision should be testable against these principles.
-
-1. **Everyone Plays®.** Designs must be legible and operable for the widest possible audience — 6-year-old players, 70-year-old grandparents, volunteer coaches reading on a phone in the sun. Accessibility is brand.
-2. **Genuine over polished.** Real parents, real volunteers, real players. Always. Stock photography of children is forbidden.
-3. **Quietly energetic.** Warm and active without being loud. Saturated accents are earned, not sprinkled.
-4. **Photography does the work.** The brand's most powerful asset is its imagery. Design frames it, never competes with it.
-5. **Restraint is the posture.** White space, simplicity, and discipline read premium. Crowding reads cheap.
-6. **Volunteer-friendly.** Coaches, refs, and team parents are the spine of the org. Anything they touch must be self-evident on first use, with zero training.
-7. **Two registers, one system.** Institutional clean and lifestyle warm both belong — held together by shared color, type, and the AYSO mark.
+**Evidence to verify.** Add the reporting period and measurement definitions for the supplied reach figures. Confirm current partner names, approved descriptions, and reuse permissions for partnership creative. Before using “the very first national organization” or “industry-leading” as public claims, attach substantiation and approved wording; do not substitute “unparalleled” for measurable evidence.
 
 ---
 
-## 3. Logo System — The AYSO Marks
+## 2. Operating principles
 
-AYSO has two primary logo use cases: the classic ring-and-square hero logo and the square logo for high-visibility applications. The four AYSO letters may also stand alone in their established AY-over-SO arrangement. Use the right treatment for the reproduction context. All approved logo files are stored in the GitHub repo at `/assets/logos/` and are the canonical source for production use — never regenerate or redraw the marks from scratch.
+1. **Recognizable everywhere, personal here.** AYSO leads family recruitment. The community name, local badge, traditions, colors and photography connect it to home.
+2. **Lead American recreational soccer.** Respect competition, coaching and player development. Show why a parent can feel confident choosing AYSO. Treat leadership as a position to earn. Substantiate rankings and claims of historical firsts.
+3. **Show the experience.** Give players, coaches, volunteers and families room to tell the story. Use clear, honest details from real places.
+4. **Design for the next action.** A parent reading on a phone in the sun should know what to do. Keep the first screen clear, use comfortable type and support keyboard and assistive technology users.
+5. **Make creative work easier.** Supply reusable artwork, local fields and short examples. A volunteer can start with an existing piece and ask for help when needed.
 
-**Visual reference:** See the file structure and naming convention in Section 3F below. Logo files render directly in GitHub — click any SVG in the repo to preview it.
+### Distinctive assets
 
----
-
-**Confirmed logo direction:** Keep the classic ring-text logo as the primary hero. Use the square mark when small scale, production registration, or legibility makes the ring text ineffective. The standalone letter arrangement is also permitted. These are complementary expressions of the same identity and may appear within the same experience: a classic hero logo and square favicon are a valid pairing.
-
-**NATIONAL VERIFICATION REQUIRED — production details only:** Confirm final exported artwork, standalone-letter files, colorway coverage, trademark details, clear space, and medium-specific minimum sizes. The primary logo use cases do not need to be reapproved. Do not generate substitute logo artwork when a distribution asset is missing.
-
-### 3A. The AYSO Badge (Master Mark)
-
-**Description:** A circular seal containing the AYSO square in the center. Around the upper arc: "AMERICAN YOUTH SOCCER ORGANIZATION" in red. Around the lower arc: "EST. 1964" in blue. Outer ring border in black. The square fill is Heritage Blue with the letters AY (top row) and SO (bottom row) in black, set in a Clarendon-family bold slab serif, divided by a horizontal rule.
-
-**Formal name:** The AYSO Badge.
-**Conversational name:** the Badge.
-**File prefix:** `ayso-badge-`.
-
-**When to use the Badge:**
-- Official documents, certificates, championship awards
-- Formal signage and dimensional graphics
-- The "About AYSO" sections of websites and reports
-- Tier I lifestyle merchandise where heritage authenticity is the point
-- Annual reports, board materials, NAGM official collateral
-- Anywhere AYSO is being represented as an institution
-
-**Construction rules (never violate):**
-- Use the intact Badge artwork for the classic hero treatment. For a square or letters-only application, use the corresponding authorized artwork rather than cropping or extracting the Badge.
-- Never recolor outside the approved colorways (see 3D)
-- Never rotate, distort, stretch, or skew
-- Never place over busy photography without a solid color buffer
-- Never reproduce smaller than 1.25 inches (90px) — arc text becomes illegible
-- Clear space: minimum 1/4 of the Badge diameter on all sides
+Protect the marks first. Build recognition through color and type, then heritage cues such as 1964, the Saturday environment, expressive graphics and verbal assets. Choose the few details that fit the job. A logo download needs the clearest view of the mark. A sticker can carry the whole memory of halftime in one orange slice.
 
 ---
 
-### 3B. The AYSO Square Mark and Standalone Letters
+## 3. Logo system
 
-**Description:** The standalone AYSO square (without the surrounding circular seal). Square container with AY (top row) and SO (bottom row) in the AYSO Clarendon-family serif letterform, divided by a horizontal rule.
+Start with the **Traditional Badge** when introducing AYSO to families. The **AYSO Square** is the compact signature. At the heart of both are the original AY over SO letters. Use the supplied art at its original proportions. Do not trace it, retype it, extract a piece of it, draw a line between the rows or generate it with AI.
 
-**Formal name:** The AYSO Mark.
-**Conversational name:** the Mark.
-**File prefix:** `ayso-mark-`.
+### 3A. Choose for the job
 
-**When to use the Mark:**
-- Modern applications where the Badge would feel too formal
-- Apparel branding, hat embroidery, social profile images at small sizes
-- Co-branded lockups (AYSO + Region)
-- The Lock / Canvas / Remix system (see Section 4)
-- App icons, favicons, small UI applications
-- Activations and event branding where AYSO needs to feel current
+| What are you making? | Start with | Check at final size |
+|---|---|---|
+| Registration flyer, sign, certificate or family communication | Traditional Badge | The words around the ring should read clearly. Choose the supplied version under 3F. |
+| Profile image, small digital placement or integrated badge | AYSO Square | Keep all four letters clear, square corners intact and the mark clear of the circular crop. |
+| A design that supplies its own contrast behind the letters | Supplied AYSO Letters | Retain AY over SO, spacing and proportions. Use only on a clear background. |
+| A wide, shallow space such as the band on a pom pom hat | Supplied Horizontal AYSO | Use the single-line art when the Square would become too small. Never rearrange the stacked mark yourself. |
+| Official playing kit | Current program specifications | Check placement, measurements, artwork and approvals before ordering. Section 12 covers production. |
 
-**Construction rules:**
-- Letters always remain in the AYSO serif letterform unless using replacement artwork explicitly approved by National
-- AY always on top row, SO always on bottom, divided by horizontal rule
-- Square proportions are exact — never stretch into a rectangle
-- Do not impose a universal 54px minimum on the Square Mark: favicons are an intended use. Verify legibility at the actual output size using authorized small-format artwork. Confirm minimum sizes separately for print, embroidery, and other production processes.
-- Clear space: minimum 1/2 the cap height of the letters on all sides
+A Badge leading a page and a Square serving as its favicon can coexist. Use the supplied Double American treatment selectively when the full organization name needs to appear outside the ring. Keep the classic ring artwork intact.
 
----
+### 3B. Integrated badges
 
-**Standalone letters:** The four AYSO letters may appear without the square boundary or surrounding ring. Preserve the established AY-over-SO pattern, proportions, spacing, and letterforms. Use supplied vector artwork, not retyped letters. Confirm export filenames and availability before production.
+**Keep your existing Region badge.** Apply these measurements to new badges and major redesigns for Sections, Areas, Regions, programs and events. Send new or substantially redesigned Region badges to AYSO Marketing for review.
 
-**Combined use:** The Badge can serve as a website’s hero identity while the Square Mark serves as its favicon. Different reproduction roles justify both within one experience.
+Use the standalone Square. Apply the same principle to program identities such as AYSO PLAY!, Alliance, EXTRA and EPIC when their owners update them. Nesting the Traditional Badge makes the ring text harder to read and reduces the space available for the letters. Demonstrate this in Region guidance with a single shield shape.
 
-### 3C. Co-branded Lockup (AYSO + Region)
+1. Measure the widest visible part of the badge. Exclude transparent margins, external text and a detached <sup>®</sup>.
+2. Measure the side of the visible AYSO Square. If a ring is present, count only the inner Square.
+3. Divide the Square width by badge width. **25% minimum, 33% preferred.** On a 96 px shield, use at least 24 px and aim for 32 px. A 10% example is too small for a new badge.
+4. Check all four letters at actual viewing size. Increase their prominence if needed. Never modify an uploaded badge automatically.
 
-**Pattern:** AYSO Mark on the left → vertical rule → Region name and identifier on the right.
+### 3C. Community names and partners
 
-**Rules:**
-- AYSO mark always appears first (left position) — it is always the hero
-- AYSO mark must be at least equal in visual weight to the regional element, never smaller
-- Vertical rule sits at 50% opacity of the dominant text color
-- Regional name in Roboto Bold, all caps; Region number in Space Mono, all caps, smaller
-- Lockup reads left-to-right in all left-to-right contexts (no exceptions)
-- For exact spacing between the AYSO mark and adjacent text, see the Shim System
+Use **AYSO Irvine** in public text. Choose the community name families recognize and use it consistently on websites, social profiles, signs and registration materials. Reserve Region numbers for operations or disambiguation. Prefer a handle like `@AYSO_CommunityName` or `@CommunityName_AYSO` when available. Confirm the real handle before use.
 
-**Visual reference for spacing:** ![Shim System](assets/reference-guides/shim-system.png)
+When the mark sits on the left, it already says AYSO. Put **Irvine** to the right of the Traditional Badge. For a two-line example, set **Moorpark** above **All Star**. Give **Local sponsor** its own space below. Use generic sponsor credits in examples.
 
-Full shim system specifications are documented in `/assets/reference-guides/shim-system.svg`.
+Let **X** equal the side of the AYSO Square, including when it sits inside the ring.
 
----
+| Application | Measurement |
+|---|---|
+| Standalone Traditional Badge | Leave at least ½X of clear space outside the circle on every side. |
+| Standalone Square | Leave at least ¼X around the Square. |
+| Community name or adjacent descriptor | Leave ¼X between the outside edge of the mark and the first letter. |
+| Companion text height | Align the visible top and bottom of the entire group of letters with the top and bottom of the Square. |
 
-### 3D. Approved Colorways
+Check actual letter shapes, including the R and V in Irvine. Preserve natural spacing and use two lines for a long name. Never squeeze type to fit. Keep guide lines outside the artwork and out of exported designs.
 
-Each mark is available in four colorways. The colorway you use depends on the surface the mark will sit on, the register (institutional vs. lifestyle), and the contrast required.
+| Partnership | How to show it |
+|---|---|
+| AYSO-led | AYSO leads. Put the sponsor in a separate credit area. |
+| Balanced | Give both identities comparable visual weight with clear space around each. |
+| Partner-led | Supply the correct AYSO file and check the proof on the partner’s background. |
+| Presented by | Let the event lead. Separate the approved attribution and sponsor from its identity. |
 
-**RWB (Red/White/Blue) — Hero / Brand Default**
-- Heritage Blue square fill, Signal Red arc text, black letterforms and outer ring
-- The default hero version of the mark
-- Use on Field White or Cream surfaces
-- Files: `ayso-badge-rwb.svg`, `ayso-mark-rwb.svg`
+Check the agreement, permissions, scope and dates. Use approved recognition templates for routine sponsorships. AYSO Marketing reviews formal logo combinations and exceptions. Avoid implying endorsement beyond the agreement.
 
-**White — All-White Treatment**
-- Entire mark in pure white (#FFFFFF)
-- For maximum contrast on dark backgrounds — Navy, Black, dark photography
-- Use when the lifestyle register calls for high-contrast clarity
-- Files: `ayso-badge-white.svg`, `ayso-mark-white.svg`
+### 3D. Contrast and color
 
-**Field White — Brand-Matched Off-White**
-- Entire mark in Field White (#F7F8FA)
-- For dark backgrounds where a brand-matched off-white reads more refined than pure white
-- Use in Tier I lifestyle merchandise, Aviator Nation register, premium contexts
-- Files: `ayso-badge-field-white.svg`, `ayso-mark-field-white.svg`
+Use the supplied full-color Badge or Heritage Blue Square on a light, quiet background. On dark surfaces prefer Field White (#F7F8FA). Pure white (#FFFFFF) is a fallback. For single-color work, use the appropriate supplied light or dark artwork. Transparent lettering takes on the background color. Test the actual file on its final surface.
 
-**Black — Monochrome Treatment**
-- Entire mark in Pure Black (#0A0A0A)
-- For light backgrounds where a single-color treatment is required
-- Use in single-color printing contexts, embroidery on light fabrics, low-contrast applications
-- Files: `ayso-badge-black.svg`, `ayso-mark-black.svg`
+Keep the Square crisp and unframed. Do not add outlines, borders, shadows, halos, keylines, effects or rounded corners to either mark. Move a mark off busy photography or choose a contrasting variant. Show added outlines only as a mistake paired with the correct treatment. Keep historical comparisons out of the volunteer guide.
 
----
+### 3E. Files and distribution
 
-### 3E. Choosing the Right Logo File
+Offer **Find a logo** by project, a separate choice by mark and an all-files download when the package has been checked. Prefer PNG for everyday use and SVG for scalable work where supported. Verify the final print or embroidery proof. Use only approved distribution exports.
 
-The `/assets/logos/` folder contains transparent variants and composite (background-baked) variants of each mark. Use this decision logic to choose the correct file:
+These links identify files in this repository. They indicate available formats, not production clearance for a new use.
 
-**Light backgrounds (Field White, Cream, light photography):**
-Use the RWB transparent version. The black elements provide natural contrast.
-- `ayso-badge-rwb.svg`
-- `ayso-mark-rwb.svg`
+| Existing example | Format |
+|---|---|
+| [Full-color Traditional Badge](ayso-badge-rwb.svg) · [with registration symbol](ayso-badge-rwb-r.svg) | SVG |
+| [Full-color Badge on Field White](ayso-badge-rwb-on-field-white.svg) | SVG |
+| [Full-color Badge with transparency](ayso-badge-rwb-512.png) | PNG |
+| [Heritage Blue Square with Field White letters](ayso-square-heritage-blue-on-field-white-512.png) | PNG |
+| [Heritage Blue Square with transparent letters](ayso-square-heritage-blue-512.png) · [Field White Square](ayso-square-field-white-512.png) | PNG |
 
-**Dark backgrounds (Navy, Black, dark photography):**
-Choose between two options:
+Check the background fill, transparency, colors, edges, symbol and legibility of each export before distribution. Verify a separate approved file exists for the requested format. The Square SVG, standalone Letters and Horizontal AYSO exports are not included in this revision. Ask AYSO Marketing for missing artwork. Never infer an asset URL from a naming convention.
 
-- **For maximum contrast** — use the White transparent version (pure white, clinical clarity)
-  - `ayso-badge-white.svg`, `ayso-mark-white.svg`
-- **For brand-refined lifestyle** — use the Field White transparent version (matches brand off-white)
-  - `ayso-badge-field-white.svg`, `ayso-mark-field-white.svg`
-
-**Single-color light backgrounds:**
-Use the Black transparent version. Suitable for monochrome printing, light fabric embroidery, low-contrast applications.
-- `ayso-badge-black.svg`, `ayso-mark-black.svg`
-
-**Uncertain or user-controlled backgrounds (email, web, dark-mode capable apps):**
-Use a composite variant with the background baked in. This protects against dark-mode inversion and unpredictable rendering environments. Composites are available for the most common surface combinations:
-
-- `ayso-badge-rwb-on-field-white.svg` — RWB on Field White (default safe choice)
-- `ayso-badge-rwb-on-white.svg` — RWB on pure White
-- `ayso-badge-white-on-black.svg` — White on Black
-- `ayso-badge-field-white-on-black.svg` — Field White on Black
-- `ayso-badge-black-on-white.svg` — Black on White
-- `ayso-badge-black-on-field-white.svg` — Black on Field White
-
-**Production printing where the paper provides the background:**
-Use the transparent version. The unprinted paper becomes the background. No composite needed.
-
-**Never use the transparent version on a Field White or Cream page that might be viewed in dark mode.** Dark-mode rendering can invert the page background, leaving the black elements of the mark with no contrast. Use a composite variant instead for any digital surface where dark mode is possible.
-
----
-
-### 3F. Registered Mark (®) Versions
+### 3F. Registered marks
 
-The ® symbol provides legal notice that AYSO is a registered trademark. Each colorway is available in both standard and registered (®) versions. The `-r` suffix in the filename indicates the registered version.
+In text, always superscript the registration symbol, including in **Everyone Plays<sup>®</sup>**. Use the HTML superscript element or the equivalent typesetting control. If the channel is plain text, retain the actual symbol and flag formatting for final review.
 
-**Use the ® version when:**
-- The mark appears on goods being sold (apparel, merchandise)
-- The mark is featured prominently on marketing materials promoting AYSO
-- The piece is a legal document, contract, or vendor agreement
-- This is the first or most prominent use of AYSO on the piece
+For the Badge, use the supplied artwork unchanged. Apply this check in order.
 
-**Use the standard (non-®) version when:**
-- The mark appears in casual editorial mentions or social copy
-- The use is small enough that the ® symbol would be illegible (small app icons, favicons, embroidery below 0.75 inch)
-- The mark has already appeared with ® elsewhere on the same piece (subsequent uses don't require the symbol)
-- The use is internal-only and not customer-facing
+| At actual size and viewing distance | Use |
+|---|---|
+| The ring is clear and the R reads as an R | Badge with <sup>®</sup> |
+| The ring is clear but the R is unreadable | Badge without <sup>®</sup> |
+| The ring is hard to read | AYSO Square |
 
-**When in doubt:** Use the ® version on the first and most prominent placement of the mark, and the standard version for subsequent uses on the same piece.
+Test at normal screen zoom, on a print proof or on a stitched sample. A single pixel or inch cutoff cannot cover every surface. Never add, remove, reposition or enlarge a symbol on a file. Ask AYSO Marketing about contractual exceptions.
 
-**Example file pairs:**
-- `ayso-badge-rwb.svg` (standard) and `ayso-badge-rwb-r.svg` (registered)
-- `ayso-badge-rwb-on-field-white.svg` (standard) and `ayso-badge-rwb-r-on-field-white.svg` (registered)
+### 3G. File handling
 
----
+The current repository has Badge SVGs and PNGs plus Square PNGs at the root. Filenames containing `-r` as a separate modifier indicate a registered variant. Test both light and dark modes. A filename alone does not establish visible fill, approval or current availability.
 
-### 3G. File Naming Convention
+### 3H. Public library
 
-All logo files follow this pattern:
+Publish checked standard SVG and PNG suites for use without a login. Keep in-progress, experimental, superseded and permission-limited materials out of recommendations and packages. Confirm that individual downloads and the ZIP contain the same files.
 
-```
-{org}-{mark-type}-{colorway}-{modifier}.{ext}
-```
+### 3I. Production masters
 
-**Components:**
-- `{org}` — always `ayso`
-- `{mark-type}` — `badge` or `mark`
-- `{colorway}` — `rwb`, `white`, `field-white`, or `black`
-- `{modifier}` — optional. May include `-r` (registered) and/or `-on-{background-color}` (composite)
-- `{ext}` — `svg` or `png`
+Keep working originals and source layers in restricted AYSO storage. Public access to a distribution file does not grant permission to alter the identity or reuse a partner’s artwork.
 
-**Order of modifiers:** `-r` comes before `-on-{background}`. Example: `ayso-badge-rwb-r-on-field-white.svg`.
+### 3J. AI and templates
 
-**Naming rules:**
-- All lowercase
-- Hyphens only (no underscores, no spaces, no mixed case)
-- Power-of-2 sizes for PNG files where applicable (e.g., `-512`)
-- No year or version suffixes — version history lives in Git
-
----
-
-### 3H. Folder Structure
-
-The logo library is organized as follows:
-
-```
-/assets/logos/
-├── badge/
-│   ├── svg/
-│   │   ├── ayso-badge-rwb.svg
-│   │   ├── ayso-badge-rwb-r.svg
-│   │   ├── ayso-badge-rwb-on-field-white.svg
-│   │   ├── ayso-badge-rwb-r-on-field-white.svg
-│   │   ├── ayso-badge-rwb-on-white.svg
-│   │   ├── ayso-badge-rwb-r-on-white.svg
-│   │   ├── ayso-badge-white.svg
-│   │   ├── ayso-badge-white-r.svg
-│   │   ├── ayso-badge-white-on-black.svg
-│   │   ├── ayso-badge-white-r-on-black.svg
-│   │   ├── ayso-badge-field-white.svg
-│   │   ├── ayso-badge-field-white-r.svg
-│   │   ├── ayso-badge-field-white-on-black.svg
-│   │   ├── ayso-badge-field-white-r-on-black.svg
-│   │   ├── ayso-badge-black.svg
-│   │   ├── ayso-badge-black-r.svg
-│   │   ├── ayso-badge-black-on-white.svg
-│   │   ├── ayso-badge-black-on-field-white.svg
-│   │   ├── ayso-badge-black-r-on-white.svg
-│   │   └── ayso-badge-black-r-on-field-white.svg
-│   └── png/
-│       └── (512×512 versions of each variant, generated on demand)
-└── mark/
-    ├── svg/
-    │   └── (Mark variants — coming soon)
-    └── png/
-        └── (Mark PNGs — coming soon)
-```
-
-**SVG and PNG distinction:** SVG files are the source of truth — scalable, editable, font-outlined, used by designers and AI tools. PNG files are rasterized snapshots at specific sizes for end-use contexts where SVG isn't supported. PNG files are generated from the corresponding SVG using the project's export workflow.
-
----
-
-### 3I. Master Source Files (Internal Only)
-
-The editable master files for the Badge and Mark are maintained as Adobe Illustrator (.ai) files outside of this repository. They are accessible only to the AYSO National Brand Team and authorized design partners.
-
-The .ai files contain all colorway variants as separate artboards within a single document, allowing coordinated updates across the variant set. All SVG and PNG files in this repository are exported from these master files — never edit the distribution SVGs directly without first updating the master.
-
-**On-demand formats (EPS, large-format PNG, vendor-specific exports)** are generated from the .ai master only when a specific production need requires them. Standard SVG and 512×512 PNG variants in this repository cover the vast majority of use cases.
-
----
-
-### 3J. AI Generation Notes
-
-When generating any AYSO mark for output, AI tools should:
-
-1. **Pull the actual file from the repo when possible.** The canonical source files at `/assets/logos/` are the only legitimate AYSO marks. Do not regenerate the badge or mark from scratch.
-
-2. **Choose the correct colorway** using the decision logic in Section 3E. Default to RWB on light backgrounds; default to Field White (lifestyle) or White (high-contrast) on dark backgrounds.
-
-3. **Apply the ® version** when generating commercial or promotional materials. Apply the standard version for casual editorial or small-application contexts.
-
-4. **Respect the construction rules.** Never modify the letterforms, the proportions, or the geometry of the marks. The Lock/Canvas/Remix system (Section 4) governs what may flex.
-
-5. **Apply the Shim System** for spacing between the mark and any adjacent text. See the visual reference at `/assets/reference-guides/shim-system.png`.
-#### Definitions
-
-- **AYSO Square** — The inner square inside the Heritage Badge containing
-  the AY/SO letterforms. This is the measurement anchor for the entire
-  shim system.
-- **Main Shim** — Width or height equal to **1/4 the height of the AYSO
-  Square**. Default spacing for all primary lockups.
-- **Alternative Shim** — Width or height equal to **1/8 the height of the
-  AYSO Square** (half the main shim). Reserved for constrained
-  applications.
-
-#### When to Use Each
-
-**Main Shim — default for:**
-- AYSO mark + headline text lockups
-- AYSO mark + region name (co-branded lockups, see Section 3C)
-- AYSO mark + program name (Kickstart, EXTRA, Alliance, EPIC)
-- AYSO mark + sponsor mark (when permitted)
-- All primary marketing and event applications
-
-## Trademark Notice
-
-AYSO® and the AYSO badge are registered trademarks of the American Youth 
-Soccer Organization. Use of the ® symbol is 
-required in commercial contexts; see DESIGN.md Section 3F for usage rules.
-
-- **Alternative Shim — only for:**
-- Small social avatars and app icons paired with text
-- Embroidery applications where physical space is constrained
-- Jersey numbers paired with the mark
-- Any application where the Main Shim would force the lockup off the
-  available surface
-
-#### Text Height Rule
-
-Adjacent headline text height must match the height of the AYSO Square
-(measured cap-height to baseline). For multi-line headlines, the combined
-text block height — including line-height — should approximately equal
-the height of the square. This keeps the lockup balanced regardless of
-how many lines of text are set.
-
-#### Vertical Lockups
-
-The shim system applies identically to vertical lockups (mark above text).
-Main Shim = 1/4 the height of the AYSO Square, applied as vertical
-spacing. Text width should approximately match the width of the badge.
-
-#### Hard Rules
-
-- Never reduce the shim below the Alternative Shim measurement
-- Never increase the shim beyond the Main Shim measurement (text begins
-  to feel disconnected from the mark)
-- Never set adjacent text larger than the AYSO Square — text must never
-  overpower the mark
-- Always vertically center text to the midpoint of the AYSO Square in
-  horizontal lockups
-- Always horizontally center text to the midpoint of the badge in
-  vertical lockups
-
-#### AI Generation Note
-
-When generating any AYSO lockup, calculate spacing as a function of the
-AYSO Square height before placing adjacent elements. Default to the Main
-Shim. Use the Alternative Shim only when the deliverable explicitly
-requires constrained dimensions.
-
----
+Choose a supplied asset. When an assistant cannot access the artwork, offer a labeled space for the correct file and link to a verified source if available. If scale or reproduction is unknown, ask for a proof. Never claim to have inspected an unseen image.
 
 ## 4. The Lock / Canvas / Remix System
 
-The square is a creative playground as well as a consistent recognition device. The confirmed direction allows exploration inside and around the square and lockups with other graphic elements, while preserving the AYSO letterforms and established arrangement.
+| Layer | What stays fixed or can change |
+|---|---|
+| **Lock** | Artwork, proportions, spelling, mission hierarchy, clear space, contrast, permissions and any applicable uniform rules. |
+| **Canvas** | Approved template fields for community name, dates, photo, program facts, badge and local accent. Start with red, white and blue. A template may allow local stripe colors or a designated standalone Square field. Keep the letters and entire Traditional Badge fixed. |
+| **Remix** | AYSO Marketing creates and supplies special editions, including seasonal treatments. Use only within the release’s scope. Never ask a volunteer or AI to improvise a special edition. |
 
-Nike ACG is a reference for flexible graphic expression around a recognizable mark, not artwork to copy or a claimed brand affiliation.
+### Creative review
 
-### 4A. The Lock
+- **Create freely** with approved templates, routine local communications and sponsor recognition within approved terms. Use the short check in Section 15 before sharing.
+- **Let’s collaborate** when a volunteer wants a second look or a production question needs help. Offer a useful starting point and human support.
+- **AYSO Approval** applies to new or substantially redesigned Region badges, formal partner lockups, special editions and exceptions. Send these to AYSO Marketing. Existing Region badges can stay in use.
 
-- Preserve the AYSO letterforms and AY-over-SO arrangement.
-- Choose the classic hero, square, or standalone-letter treatment for its reproduction role.
-- Keep the mark legible at the final size and on the final surface.
-- Preserve the mission and philosophy names and order in Section 1A.
-- Follow program-specific uniform requirements.
+AYSO Marketing holds final creative authority with input from Sections, Areas and Regions. Program and policy owners verify their areas. No individual approval is required for every routine post.
 
-### 4B. The Canvas
-
-Explore square fills, textures, patterns, supporting graphic elements, and lockups while preserving the letterforms and their arrangement. Regional photography, backgrounds, and supporting accents may also carry local identity.
-
-**NATIONAL VERIFICATION REQUIRED — implementation boundaries:** Document which treatments use the existing palette, which require new artwork or a production variance, and how examples are reviewed. The creative-playground direction itself is established; the remaining work is to define repeatable examples and limits.
-
-### 4C. The Remix
-
-Creative variation may change the square’s treatment and supporting graphics. It does not authorize redrawing the four letters or changing their established arrangement. Any proposed exception to those elements requires separate approval and approved production artwork.
-
-
+---
 
 ## 5. Color Tokens
 
-**Defined palette:** Sections 5A–5D specify the colors and functional mappings for this system. Use those values for this draft; no blanket palette reapproval is pending.
-
-**NATIONAL VERIFICATION REQUIRED — production accuracy:** Verify the Pantone-to-digital mappings against the intended print process and reference library. Confirm colorway assets match the specifications. These are production checks, not a request to select a new palette.
-
-
-
-Color is precise. Use these exact values. Do not introduce gradients or unauthorized tints unless explicitly part of the design system.
-
-**Visual reference:** ![AYSO Color Palette](assets/reference-guides/color-palette.png)
+Use these values for digital work. Confirm print matches with a physical proof. Verify artwork against the intended surface. The Brand Hub gradient is defined in Section 8B.
 
 ### 5A. Primary Foundation
 
@@ -509,8 +236,8 @@ Color is precise. Use these exact values. Do not introduce gradients or unauthor
 
 **Foundation rules:**
 - Heritage Blue is the dominant brand color — appears in some form on virtually every piece in the institutional register
-- Signal Red is the hero brand red — used for the Heritage Badge arc text and brand accent moments. Never used as a functional UI color (that's Crimson's job)
-- Heritage Blue and Signal Red together create the RWB master mark; this combination is reserved for the Heritage Badge and patriotic moments
+- Signal Red identifies the name on the Traditional Badge. The Brand Hub also uses it for primary actions. Reserve Crimson for errors and critical alerts.
+- Heritage Blue, Signal Red and Field White carry the core identity. Use this palette throughout the Brand Hub. See Section 8B.
 - Pure Black is for letterforms, type, and structural elements; never used as a wash or fill on large surfaces
 
 ### 5B. Extended Palette (Lifestyle / Register B)
@@ -528,11 +255,11 @@ Color is precise. Use these exact values. Do not introduce gradients or unauthor
 
 **Extended palette rules:**
 - Navy (#1A2744) is the lifestyle dominant. Deeper and more premium than Heritage Blue. Used for fan wear, premium merchandise, and Register B applications.
-- Camel and Cream are the warmth pair — they appear together in Aviator Nation-register applications
+- Camel and Cream are the warmth pair — pair them on lifestyle pieces
 - Vintage Gold is reserved for premium tier and embroidery — not used in primary print or digital surfaces
 - Sky is the lighter blue option for apparel, youth-program contexts, and any moment where Heritage Blue or Navy would feel too heavy. It is never used as the primary brand color in institutional materials.
-- Washed Blue is reserved for the Aviator Nation register — aged photography, retro merchandise, vintage treatments. Distinct from Sky in mood: Washed Blue feels lived-in, Sky feels fresh.
-- Grass and Sunset Orange are flash colors — accent only, never dominant
+- Washed Blue is reserved for lifestyle work — aged photography, retro merchandise, vintage treatments. Distinct from Sky in mood: Washed Blue feels lived-in, Sky feels fresh.
+- Sunset Orange is a signature accent inspired by halftime orange slices. Use it in lettering, stickers and supporting details. Grass can be a photographic texture. Keep the core palette recognizable.
 
 ### 5C. Functional & Neutral Palette
 
@@ -545,7 +272,7 @@ Color is precise. Use these exact values. Do not introduce gradients or unauthor
 ```
 
 **Functional palette rules:**
-- Crimson is exclusively for errors, alerts, and critical UI states — never used as a brand decorative red. Signal Red carries the brand red role; Crimson carries the functional warning role. The two are never used in the same composition.
+- Crimson is exclusively for errors, alerts, and critical UI states — never used as a brand decorative red. Signal Red carries the brand red role; Crimson carries the functional warning role. Keep those uses visually distinct.
 - Cloud and Blush are soft surfaces for informational and feedback contexts. Both work well as background fills for callout panels, status messages, and gentle visual emphasis without competing with the primary palette.
 - Mist and Fog form the neutral hierarchy for UI structure. Mist for panels, cards, and dividers. Fog for secondary text, captions, and supporting information that should recede from primary content.
 
@@ -572,53 +299,29 @@ For digital applications and product surfaces, brand colors map to semantic UI t
 --divider:               #D1D5DB    /* (Mist) — hairlines, separators */
 ```
 
-### 5E. Regional Accent Slot
+### 5E. Regional accents
 
-```
---ayso-regional-accent:   [HEX]     /* One color per region — submitted for approval */
-```
+Regions may use their own colors in the fields an approved template makes editable. Test contrast against the actual photo, text and supplied marks. Keep AYSO prominent. Preserve all master artwork. No registration of colors in GitHub is needed for routine personalization.
 
-Each AYSO region may register one signature accent color, used in regional materials only — never in national communications. It must:
+### 5F. Color balance
 
-- Sit comfortably alongside Navy or Heritage Blue without clashing
-- Maintain readability at typical apparel embroidery sizes
-- Be supplied as a hex value with optional Pantone reference
-- Be approved by AYSO national before regional rollout
+For a typical graphic, start with 60–70% foundation, 15–20% breathing room, 8–12% warm accent and up to 10% local accent. For example, 65% blue, 20% Field White, 10% Signal Red and 5% local color. Use these as composition targets. Natural photography, existing Region badges, approved templates and the Hub interface have their own balance.
 
-Approved regional accent colors are documented in the repo as they're registered. See CONTRIBUTING.md for the regional accent submission process.
+### 5G. Combinations to avoid
 
-### 5F. Color Ratio Rules
-
-For any AYSO composition, use these ratios as targets:
-
-- **60–70% foundation** — Heritage Blue (Register A) or Navy (Register B)
-- **15–20% breathing room** — Field White or Cream
-- **8–12% warmth accent** — Camel, Vintage Gold, or Signal Red
-- **5–10% regional accent** — Where applicable
-
-Signal Red is a punctuation, never a wash. Regional accents never exceed 10%. Sky and Washed Blue, when used, count toward the foundation budget — they do not get their own additional allocation.
-
-### 5G. Forbidden Color Combinations
-
-These combinations are absolute. No prompt overrides them.
-
-- **Signal Red + Grass Green** together (too "soccer-cliché," too literal)
-- **Heritage Blue + Navy** in the same composition (visually too similar, creates muddy reads)
-- **Crimson used as a brand decorative red** — Crimson is a functional UI color only. Use Signal Red for brand moments.
-- **Signal Red + Crimson together** — they read as the same color and create visual confusion
-- **Sunset Orange dominant** — it is always an accent, never a primary surface
-- **Pastel tints of any brand color** — the brand does not use pastels (Blush is the exception, and only for functional feedback surfaces)
-- **Neon or fluorescent versions** of any color
-- **Black backgrounds with color text** — AYSO is not a luxury brand; use Navy or Field White instead
-- **Sky as the institutional primary** — Sky is a lighter blue for lifestyle and youth contexts only; institutional materials use Heritage Blue
+- A blue mark on similar blue, including a gradient. Show Heritage Blue and Signal Red samples on Field White and Field White on navy.
+- Signal Red and Crimson for competing actions, or color alone to distinguish a warning.
+- Signal Red on flat Grass Green, large orange backgrounds, fluorescent substitutions and unapproved tints.
+- Sky as the primary institutional color. Keep it for secondary uses.
+- Low-contrast type on a photo, in a diagram or in a button state. Change the surface or use a different supplied variant.
 
 ### 5H. Contrast Rules
 
-**NATIONAL VERIFICATION REQUIRED — accessibility:** Validate the actual token combinations, text sizes, and interaction states before implementation. In particular, the Sky/Washed Blue light-text requirement below must not override the contrast thresholds. Resolve any failing combination by changing the foreground or background; do not ship it because a palette rule requires it.
+Check each foreground and background together, including gradient extremes, hover, keyboard focus, active states and mobile controls.
 
 - Body text on any surface must hit **WCAG AA 4.5:1** minimum
 - Interactive elements (buttons, links, form fields) must hit **3:1** against adjacent surfaces
-- Large display text (24pt+) may meet **WCAG AA Large 3:1** minimum
+- Large display text (24 px or larger, or bold at 19 px or larger) may meet **WCAG AA Large 3:1** minimum
 - Status colors must never carry meaning alone — pair with an icon or text label
 - Cloud and Blush surfaces require Pure Black or Navy text for readability — never colored text on these surfaces
 - Do not require light text on Sky or Washed Blue. Field White and Cream do not meet the 4.5:1 body-text threshold on these fills. Use Pure Black for normal-size text or another verified combination. Test large text and controls against their applicable thresholds.
@@ -627,11 +330,7 @@ These combinations are absolute. No prompt overrides them.
 
 ## 6. Typography
 
-**Defined typography:** Roboto is the primary family; Space Mono is the utility family. The weights, roles, and scale below define the current direction. No further typeface-selection approval is pending. Record the effective date and transition from older materials in the publication history.
-
-
-
-Two typefaces. Two clear roles. The system is intentionally tight — discipline reads premium.
+Use Roboto for content and Space Mono for utility details. Confirm font licensing and production files before delivery.
 
 ### 6A. Roboto — Primary Typeface
 
@@ -655,11 +354,11 @@ text-transform: uppercase (default for labels)
 letter-spacing: 0.15em to 0.30em
 ```
 
-**Use for:** Labels, tags, dates, locations, regional identifiers, captions, metadata, navigation, eyebrow text.
+**Use for:** Labels, tags, dates, locations, regional identifiers, captions and metadata. Use Roboto for Hub navigation.
 
-### 6C. The AYSO Letterform (within the mark only)
+### 6C. AYSO letterforms as artwork
 
-The letters AY and SO inside the AYSO square are set in a **Clarendon-family bold slab serif** with specific proportions established by the historic AYSO mark. This letterform exists only inside the square — not used for headlines, body text, or any other application. Treat it as a logotype, not a typeface.
+Use supplied AYSO artwork for the distinctive AY over SO arrangement. Preserve the original letter shapes and spacing in the Badge, the Square and the standalone letters. Use the separate supplied Horizontal AYSO in shallow formats. Never recreate the letters with a font.
 
 ### 6D. Type Scale (16px base)
 
@@ -690,90 +389,37 @@ The letters AY and SO inside the AYSO square are set in a **Clarendon-family bol
 - **Body is light.** Default body text is Roboto 300 (Light) or 400 (Regular) — Roboto 500+ in body reads as shouting.
 - **No italics on display.** Roboto italics are acceptable in body copy for genuine emphasis or quotations only.
 
-### 6F. Typography Hierarchy Example
+### 6F. Example hierarchy for a registration flyer
 
-```
-DISPLAY (Roboto 900, 72pt):       EVERYONE PLAYS®.
-EYEBROW (Space Mono, 12pt):       [SEASON YEAR] REGISTRATION
-H2 (Roboto 700, 36pt):            Now Open
-BODY (Roboto 300, 18pt):          Find your place in AYSO Prime soccer.
-                                  No elimination tryouts. Welcoming play.
-                                  Encouraging coaches. A community that
-                                  shows up for every player.
-CTA (Roboto 500, 16pt):           Register your child →
-META (Space Mono, 11pt):          REGION 105 · BEVERLY HILLS · TUE-SAT 9AM-12PM
-```
+| Role | Example |
+|---|---|
+| Identity | Traditional Badge beside the community name |
+| Headline | Soccer Starts Here! |
+| Supporting line | [Season] registration for [verified program name] |
+| Details | [Eligible divisions] · [Fee and inclusions] · [Deadline] |
+| Action | Register your child · [verified destination] |
 
----
+Replace all brackets and confirm the registration link and QR code before sharing.
 
-## 7. Photography Direction
+## 7. Photography and motion
 
-Photography is AYSO's most powerful brand asset. The photographs do the work — the design system frames them, doesn't compete with them.
+### 7A. Show the whole Saturday
 
-### 7A. Subject Direction
+Give the sidelines, the coach, volunteers and families as much attention as the game. Look for the moment after the pass, the coach kneeling to listen, a referee explaining a call or teammates regrouping after a goal. Competitive intensity, disappointment and a second attempt all belong.
 
-**Always show:**
-- Real AYSO families — not models, not athletic stock
-- A genuine range of ages, abilities, ethnicities, body types, and skill levels appropriate to the featured program, including adult participants where relevant
-- Effort and imperfection — the trap that didn't quite work, the laugh after a missed kick, the slide tackle, the throw-in
-- Community texture — chalk lines, cones, water bottles, folding chairs, snack bags, scoreboards (small ones, real ones)
-- Generational warmth — coach who's clearly someone's parent, sibling on the sideline, grandparent in a lawn chair
-- The badge worn proudly — jersey, polo, hat, scarf, hoodie
-- EPIC players (players with disabilities) integrated into mainstream creative — never siloed
-- Range of weather, range of light, range of seasons (fall and spring both)
-- Volunteers in their element — confident coaches, refs who know the kids, board members at folding tables
+Show the life around soccer too. A muddy trunk, a backyard goal, a coffee run in an AYSO cap and a team stopping for lunch in uniform can help a family recognize itself. Balance action with the parent’s view of the experience. A smile in every frame is unnecessary.
 
-**Never show:**
-- Pristine "club photoshoot" aesthetics — over-polished, over-styled, identical kits
-- Empty-stadium hero shots — AYSO is community, not spectacle
-- "Future pro" framing — we are not selling scholarships
-- Single-skill-level imagery where every kid looks like a future starter
-- Stock-photo "diversity" that feels assembled — real groups look like real groups
-- Anti-club body language — visible scoreboards being knocked over, mocking imagery
-- Sentimental melodrama — the brand is warm, not weepy
-- Empty "lifestyle" shots without people — the people are the point
+### 7B. Use real people and real places
 
-### 7B. Technical Direction
+Prefer authorized local photography, then cleared AYSO library material. Smartphone and professional photos are both welcome. Check light, crop, resolution, legibility and accurate skin tones. Leave room for type. There is no mandatory filter, color grade, camera or time of day. AYSO Marketing may art-direct an individual campaign.
 
-**Light:**
-- Natural light, golden hour preferred
-- Slightly underexposed in shadows — never overexposed
-- Cloudy / overcast acceptable and often beautiful for AYSO
-- Avoid harsh midday sun unless the subject demands it
+Use real AYSO participants. Never use stock children, child models, AI-generated children or AI alterations of a child’s likeness. Verify current permission for everyone shown and for this particular channel, including background subjects. If in doubt, use cleared equipment imagery, a type-led layout or a photo placeholder. See Section 14.
 
-**Color grading:**
-- Warm grade for Register B (lifestyle) — slight orange/amber pull, lifted blacks, soft contrast
-- Neutral grade for Register A (institutional) — accurate color, full contrast, clean whites
-- Never oversaturated — AYSO is not a sports drink commercial
-- Skin tones must read true — no grading that distorts complexion
+### 7C. Representation and contributors
 
-**Composition:**
-- Mix of formats: 4:5 portrait for social, 16:9 horizontal for hero web, 1:1 square for Instagram feed
-- Subject often slightly off-center — feels documentary, not posed
-- Negative space welcomed — let the subject breathe
-- Foreground/background depth using shallow focus for portraits
-- Wide environmental shots for context — but with people in them
+Check the whole portfolio for a range of ages, abilities, geographies, languages, cultures, genders and family structures. Show women coaching and refereeing as part of everyday soccer. Include EPIC in the wider story. A single photo can simply tell one story.
 
-**Avoid:**
-- Heavy retouching — pores, sweat, grass stains, and joy are all part of the brand
-- Dramatic film simulations that overpower the subject
-- Studio lighting that flattens reality
-- HDR that crushes natural light
-
-### 7C. Casting Direction
-
-**Yes:**
-- Real families (recruited locally per region preferred)
-- Coaches and refs who actually coach and ref for AYSO
-- Children who actually play in AYSO
-- Volunteers caught in real moments
-- Range of body types, athleticism, and skill genuinely represented
-
-**No:**
-- Professional child models
-- Adult athletes posing as parents
-- Anyone in the frame whose presence reads as "cast for diversity"
-- Kids who look like they came from a club tryout
+Invite parents to share photos if they wish. Agree on credit and permitted use separately. A credit cannot substitute for permission. Keep participation optional. Provide optional video titles, end frames and captions. Regions can choose how to film and edit. Check permissions for clips, music, voice and likeness before release.
 
 ---
 
@@ -801,13 +447,22 @@ A 4px base. Always use tokens, never raw pixels.
 
 ```
 --radius-sm:    6px      /* Inputs, chips */
---radius-md:    10px     /* Buttons, small cards */
+--radius-md:    10px     /* Small cards */
 --radius-lg:    16px     /* Cards, sheets */
 --radius-xl:    24px     /* Hero panels, modals */
---radius-full:  9999px   /* Avatars, pills */
+--radius-full:  9999px   /* Pill-shaped action buttons and selection controls */
 ```
 
-The AYSO Square Mark itself uses approximately 4px radius — sharp but not severe.
+#### Brand Hub interface
+
+The Logos page sets the design standard. Put the finished example first, a short explanation beside it and optional details below. Give volunteers an immediate path to the next action.
+
+- Anchor the surface in a bright Heritage Blue (#1B5FA7) gradient with Field White (#F7F8FA) text. The Square is the recurring identifier. Keep navigation free of decorative stripes and pitch graphics.
+- Use solid 5 px white dividers between major sections as a reference to field paint. Keep secondary rules light. Frame examples on solid contrasting surfaces.
+- Use pill-shaped actions with Signal Red (#D63A2F) and white labels for primary actions. Keep keyboard focus visible. Preserve square corners on the artwork.
+- Use plain, task-based labels, short topic navigation, search, a language selector and a mobile menu. Preserve heading hierarchy, keyboard access and the reading order when columns stack.
+- Keep construction guides off, size tools closed and technical specifications available on request. Show mistakes beside their fixes or provide a clearly labeled toggle. Offer carousel and grid views, magnification, captions and useful alternatives to images.
+- Lead the logo finder with the project. Also allow direct selection by mark. Close with Horizontal AYSO and a quiet **Est. 1964** signature. See the [Hub plan](BRAND-HUB.md).
 
 ### 8C. Grid Foundation
 
@@ -832,10 +487,10 @@ The AYSO Square Mark itself uses approximately 4px radius — sharp but not seve
 - Generous white/cream space around all elements
 
 **The Heritage Pattern (Register B — Lifestyle):**
-- Photograph with warm grade
+- A real photo or an approved product image
 - Roboto Black large display on Cream or Camel surface
 - '64 or heritage motif as supporting graphic
-- Aviator Nation-style horizontal stripe accents permitted
+- Warmup stripes may appear in campaign graphics and apparel
 - Vintage paper texture acceptable as background
 
 **The Editorial Pattern (Both registers):**
@@ -848,7 +503,7 @@ The AYSO Square Mark itself uses approximately 4px radius — sharp but not seve
 ### 8F. Composition Principles
 
 - **Let it breathe.** White space is the most powerful tool in the system.
-- **Show the human.** A composition without a person should be the exception, not the rule.
+- **Show the human.** For storytelling, let people and their surroundings lead. For asset selection, show the artwork clearly.
 - **One mark, one moment.** Don't pile logos, sponsor marks, or regional marks together. Co-branded lockups are an exception, but stop there.
 - **Premium through restraint.** Nothing in the layout should compete with the subject.
 - **Asymmetry over center-weighting.** AYSO compositions are off-center, documentary-feeling, intentional.
@@ -883,180 +538,104 @@ The AYSO Square Mark itself uses approximately 4px radius — sharp but not seve
 | Rooted | Old-fashioned |
 | Modern | Trendy |
 
-### 10B. Reference Tone
+### 10B. Audience and voice
 
-- Wieden+Kennedy at its best — confident, human, distinctively voiced, never trying too hard
-- Patagonia's clarity of conviction
-- Team USA / USOPC's institutional pride and warmth
+Speak first to parents and caregivers considering a program for a child, particularly millennial and emerging Gen Z parents with children ten and younger. Respect their ambition and the trust they place in a coach. Show what their child will learn. Address players, volunteers, adult participants, alumni and partners directly when the piece is for them.
 
-### 10C. Brand Voice Rules (Marketing & External)
+Use a little edge in advertising, social posts and merchandise. Keep decisions, dates and requests plain. Write one headline, one concrete reason to act and one next step. A parent scrolling on a phone should see what matters before reading the caption. Put detailed schedules on the linked page. Provide a tappable destination alongside any QR code.
 
-- **Mobile-first.** If a line doesn't work on a phone screen, cut it.
-- **Match the audience to the program.** For youth recruitment, speak clearly to parents, guardians, and caregivers while centering the player. Address adult players and volunteers directly in materials for them.
-- **No internal jargon.** "Pathway" is fine internally; "where soccer can take your kid" is better in the wild.
-- **Earn the line.** Headlines should reward the reader. No filler.
-- **Sentence-case CTAs.** "Register your child," not "REGISTER YOUR CHILD."
-- **All caps reserved** for Roboto Black display headlines and Space Mono utility labels.
+### 10C. Show quality through the game
 
-### 10D. Approved Phrases
+Recreation is a strength. Show skill development and meaningful competition together. A child looking up before a pass tells a parent more than an abstract promise of growth. A child who asks for the ball on the drive home shows the joy of play. Keep emotional and social development in the story without leading with educational terminology.
 
-**Mission and mantra:** “Everyone Plays®.”
+Describe the support families receive. Avoid price comparisons, claims about paid coaches and attacks on other programs. Distinguish reasons for enrolling from reasons families return. Verify local facts, especially training, equipment, assistance and playing opportunities.
 
-Use the mission prominently and consistently. Use “the philosophies” for the supporting principles, with the names and order in Section 1A. Do not use “Every Child Plays” as a substitute mission or mantra.
+### 10D. Lines with different jobs
 
-**Source-supported organizational line:** “When everyone plays, we all win. AYSO gives youth opportunities to develop through soccer, guided by our philosophies.”
+| Expression | Use |
+|---|---|
+| Everyone Plays<sup>®</sup> | The mission. Keep its exact wording and superscript symbol. |
+| Soccer Starts Here! | Enduring consumer platform. Use when inviting families to get started. |
+| Play Soccer | Expressive statement for approved graphics, apparel and social work. |
+| Brand Global, Activate Local | Internal strategy for uniting recognition and community pride. |
 
-Use this line for a short organizational description. Keep Everyone Plays® as the mission and mantra. Additional campaign copy can be developed for its particular audience and brief; it is not part of the adopted organizational wording.
+Keep “nationally recognized, locally loved” as an explanation of the strategy. “The Best Part of the Week” is an aspiration. Variations on “Starts Here” need campaign review before use as brand lines.
 
+### 10E. Living editorial guide
 
+Use the **Delicious Green Beans Test**. Ask what the audience can already see. If a word merely insists on the desired reaction, remove it. Apply these examples by context, including in AI drafts.
 
-### 10E. Phrases to Avoid
+| Reconsider | Try instead | Why |
+|---|---|---|
+| “Proud AYSO Coach” | “AYSO Coach” | Wearing it already conveys pride. |
+| “AYSO Soccer Family” on a yard sign | The AYSO mark and a soccer cue | The placement tells the story. |
+| “It’s fun!” | Show the player asking for one more turn. | A concrete moment conveys joy and effort. |
+| “We’re still looking!” or “No experience necessary!” | “Coach their first season.” Add a verified training detail. | A positive invitation respects the role and makes the first step clear. |
+| “World-class,” “premier” or “best-in-class” | A specific skill or a verified coaching resource | Evidence earns trust. |
+| “Cheap” or “just recreational” | What registration includes | Families can judge value for themselves. |
+| A Region number as the headline | AYSO plus the recognizable community | A new parent can identify the program. |
+| “Full biography” | “Bio” | Use the words people look for in a profile. |
 
-- "Unlock your child's potential" (corporate, performance-coded)
-- "Best-in-class" (jargon)
-- "Empowering the next generation" (cliché)
-- "Experience the AYSO difference" (corporate)
-- Repetitive, generic invitations without a clear action. “AYSO family” is permitted where warm and natural; community and family language can coexist.
-- "Future stars" (we are not selling scholarships)
-- Any phrase with "leverage," "ecosystem," or "synergy"
+Use an everyday tone. These are defaults for original promotional copy. Preserve accurate quotations, proper names and factual answers to questions about experience or eligibility.
 
-### 10F. Audience Needs
+### 10F. Volunteer recruitment
 
-Write for parents, guardians, caregivers, players, adult participants, and volunteers as appropriate to the program.
+Recruiting coaches and referees is the leading 2027 marketing priority. Build an enduring volunteer invitation alongside Soccer Starts Here! Keep the final campaign name open. Give each role its own reason to try it.
 
-Youth recruitment and retention copy should address:
-- Belonging, enjoyment, access, and community.
-- Coaching quality, player development, and available opportunities to continue playing.
-- Practical questions about schedules, costs, registration, equipment, and volunteering.
+- **Coaches** can spend time with their child and help other players find their feet. Show a parent with a full week who makes room for practice. Pair Positive Coaching with Player Development.
+- **Referees** help players understand the game and keep play moving. Show the calm explanation of a call and the team ready for the restart.
 
-Do not assume that decision-making roles follow gender, family structure, age, or neighborhood type.
+Show connection between peers. Respect people who prefer to stay out of the spotlight. Avoid guilt, panic, hero worship and assumptions about who coaches. State verified preparation, requirements, time commitment and next step. Answer first-time questions in the details.
 
-**NATIONAL VERIFICATION REQUIRED — audience research:** Previous audience personas and demographic assumptions have not been substantiated in this draft. Use them only after research, scope, and dates are documented. Do not claim that recruitment is led by one parent gender or retention by another.
+### 10G. Languages
 
----
+Prepare English and Spanish versions for family materials. Preserve approved names and mission language unless an authorized translation exists. Check dates, currency, links and text fit independently. Ask a fluent person to verify every non-English version, including supplied copy. Put this reminder in the review workflow, outside the finished artwork. Check every language before publishing.
 
-### 10G. Posture Toward Competitors
+## 11. Program architecture
 
-Families may consider other soccer programs, other sports, and other activities. Describe AYSO’s value accurately without unsupported cost comparisons or claims about a single chief competitor.
+**Use Core in current family communications.** Use each program’s current approved name and the offerings actually available in that community. Confirm eligibility, selection, cost, playing rules and registration details. Speak directly to adults in AYSO Adult Soccer materials.
 
-- **We do not attack.** We do not name them, we do not mock them.
-- **We are fluent in what they offer** and honest about it. Some kids genuinely want and benefit from that path.
-- **We trust parents to make the right decision** when they have full information.
-- **We are confident in our story.** AYSO can support enjoyment and development from a player’s first soccer experience through later participation.
+### Planning framework only
 
-Internal phrase: **"We're not against club. We're for kids."**
+PLAY, PRIME and PERFORM are proposed ways to help families navigate choices. They have not been adopted organization-wide. Do not generate three logos, rename a local program, advertise a required progression or automatically replace Core with PRIME.
 
----
+| Proposed grouping | What it would help families find |
+|---|---|
+| **PLAY** | Inclusive experiences including Kickstart, Pre-K, EPIC for players with disabilities, and AYSO PLAY! in schools, after school, at camps and in clinics. Preserve the full name AYSO PLAY! when referring to that program. |
+| **PRIME** | Core community soccer. The proposed label does not create a new program. |
+| **PERFORM** | Competitive offerings such as EXTRA, Alliance, Select and Academy. Reconcile differences before consolidating names. |
 
-## 11. Program Architecture
+For Core, explain open participation while space remains. For EXTRA and Alliance, describe the applicable selection process. Verify local availability and age groups, including the local Kickstart offering. EPIC and EXTRA serve different needs. Keep all programs connected to the masterbrand. Refer to Kickstart as an introduction to soccer. Verify local sessions against the program’s published age range.
 
-**Confirmed pathway labels:** PLAY, PRIME, and PERFORM. Use these as the consumer-facing pathway framework. Present development as a choice supported by enjoyment and opportunity, not an obligation for every player to advance through a hierarchy.
+## 12. Apparel & merchandise
 
-**Prime / Core naming:** Prime is the preferred forward-facing consumer term. Core is the historical, interchangeable name for the same community program. On a first mention where clarification helps, use “AYSO Prime (also known as Core).” Use Core when accurately identifying an existing policy, system label, or operational document; do not invent a difference between the two programs.
+Prioritize affinity and visibility. Make something a person wants to wear, carry or display after the event. Keep quality high and access broad. Revenue is secondary. The Hub introduces collections and links to the store for purchase and fulfillment. Lead with shared AYSO merchandise. Local customization is a later possibility.
 
-### 11A. PLAY — Entry Experiences
+### 12A. Lifestyle and heritage
 
-- **AYSO Kickstart** — A jamboree-style entry experience for ages 3–6, replacing Playground and Schoolyard Jamboree. Child-centered activities emphasize movement, imagination, confidence, and enjoyment.
-- **AYSO PLAY!** — Soccer opportunities delivered through community and school partnerships, including communities with limited access to organized soccer.
+Consider the ’64 cap, striped tee, pom pom hat, tote and stickers for water bottles, cars and laptops. Use 1964, EST. 1964, Since 1964, ’64 or the number 64 when useful. A jersey number is one way to reference the year. It is optional.
 
-The pathway label PLAY and the program name AYSO PLAY! are distinct. Include the full program name and exclamation mark when referring to that program.
+Use orange slices, grass, warmup stripes, equipment and sideline rituals as supporting graphics. Carry the energy of an athletic contest into the design. Test the final application on the material, including contrast, sizing and details that might disappear in stitching.
 
-**Visual direction:** Warm, welcoming, active; show children, caregivers, and communities participating.
+**Production reference.** For a ’64 heritage cap, the existing concept pairs a washed navy crown, camel or cream brim and a simple embroidered AYSO or 64 mark. A structured six-panel crown, curved brim, brass-finish closure and up to three thread colors are specific to that concept. Confirm the approved item specification before ordering. Let the merchandise brief determine whether a particular product needs embroidery, screen printing or another process.
 
-### 11B. PRIME — Community Soccer
+### 12B. Events and recognition
 
-- **AYSO Prime (Core)** — Community soccer centered on open participation, balanced teams, positive coaching, and player development.
+Local badges may lead on local merchandise and tournament shirts if AYSO stays legible. AYSO leads when recruiting families. Design long-lived merchandise that works beyond an event. An approved reinterpretation of the 1997 National Games graphic shows how a seasonal piece can have a second life without the event name.
 
-**Visual direction:** Real players, families, volunteers, and neighborhood fields. Represent the community across ages, backgrounds, and abilities.
+For collection captions, explain how families can purchase items or how Sections, Areas and Regions can use them as giveaways. Where confirmed, state that proceeds support Everyone Plays<sup>®</sup>. Avoid vendor credits, design explanations and unverified claims about inventory or price.
 
-### 11C. PERFORM — Competitive Options
+### 12C. On-field and functional
 
-- **AYSO EXTRA** — A selection-based competitive option within AYSO’s internal playing circuit.
-- **AYSO Alliance** — A tryout-based competitive option that participates in approved external playing circuits while remaining part of AYSO.
+Current uniform and equipment specifications govern each program. Confirm the artwork, chest placement, dimensions, process and exceptions for Core, EXTRA, Alliance and other offerings before production. Do not substitute a marketing logo or infer a uniform change from these examples. Check the current [uniform specifications](https://wiki.ayso.org/wiki/Uniform_Specifications) for the Core chest badge and applicable EXTRA and Alliance requirements.
 
-Selection does not replace AYSO’s mission or the philosophies. Explain the applicable commitment, registration, playing-time rules, and local availability accurately.
+## 13. Activations and events
 
-**Visual direction:** Focus, effort, teamwork, and enjoyment. Avoid scholarship or professional-outcome promises.
-
-### 11D. Inclusive and Continuing Participation
-
-- **AYSO EPIC** — Soccer for players with disabilities, with support adapted to participation needs. Include EPIC in mainstream storytelling and provide useful program-specific information.
-- **AYSO Adult Soccer** — Continued participation and enjoyment through adult soccer.
-
-**NATIONAL VERIFICATION REQUIRED — operational details only:** Keep eligibility, selection procedures, local availability, and program-specific playing rules aligned with the current program owners’ guidance. The pathway labels and Prime/Core naming direction are established for this draft.
-
-
-
-## 12. Apparel & Merchandise System
-
-AYSO apparel operates in three tiers.
-
-### 12A. Tier I — Lifestyle / Heritage
-**Goal:** Worn off the field. Aviator Nation × heritage Americana.
-**Items:** '64 Heritage Hat, washed crewneck sweatshirts, coach jackets, premium totes, blankets, dad hats.
-**Materials:** Washed cotton twill, midweight fleece, waxed cotton, brushed wool blends. Never synthetic.
-**Color:** Navy, Camel, Cream dominant. Vintage Gold for premium accents.
-**Branding:** Embroidered AYSO mark only — no screen print. Maximum 3 thread colors.
-**Register:** B (Lifestyle)
-
-### 12B. Tier II — Event / Fan
-**Goal:** Worn at events and on weekends.
-**Items:** Tournament t-shirts, hoodies, trucker hats, quarter-zips, jogger sets, region-specific colorways.
-**Materials:** Standard cotton/poly blends. Screen print acceptable.
-**Color:** Full palette permitted including regional accents.
-**Branding:** AYSO mark prominent; regional name and event name supporting.
-**Register:** Mixed.
-
-### 12C. Tier III — On-Field / Functional
-
-**Program requirements take precedence:** Follow current National uniform specifications and approved program exceptions. Prime (Core) jerseys/game shirts require the Traditional Logo on the upper left chest at the specified minimum size (currently three inches in diameter). EXTRA and Alliance have distinct approved logo arrangements. Use the official specifications linked in Appendix C for the applicable program; do not substitute the draft Square Mark.
-**Goal:** Worn during play.
-**Items:** Player jerseys, training tops, shorts, socks, practice bibs, kit bags, water bottles.
-**Materials:** Performance fabrics permitted (only tier where this is true).
-**Color:** Heritage Blue, Navy, Field White dominant. Functional contrast colors permitted.
-**Branding:** Use the authorized program artwork, placement, size, and variance process required for the item. Equipment and merchandise applications may require separate authorization.
-**Register:** A (Institutional / clean)
-
-### 12D. Hero Product: The '64 Heritage Hat
-
-The single most important piece of AYSO merchandise. The brand's wearable signature.
-
-**Specs:**
-- 6-panel structured crown, mid-profile, pre-curved brim, brass-finish closure
-- Crown: Washed navy cotton twill or washed wool blend
-- Brim: Camel or khaki cotton twill
-- Embroidery: AYSO mark or "64" mark on front in cream or vintage gold thread, max 3 thread colors
-
-**Approved colorways:**
-1. Washed Navy crown / Camel brim / Cream embroidery
-2. Washed Navy crown / Cream brim / Vintage Gold embroidery
-3. Black crown / Camel brim / Field White embroidery
-
----
-
-## 13. Activation & Event Standards
-
-### 13A. NAGM (National Convention)
-**Register:** A (Institutional) primary, with B accents for merchandise area.
-**Treatment:** Full environmental brand takeover. Heritage Badge prominent. Limited-edition '64 merchandise drops. Real AYSO families and coaches showcased.
-
-### 13B. Regional Tournaments
-**Register:** B (Lifestyle) leaning.
-**Treatment:** AYSO mark always top-left on banners. Regional accent color on one feature element. Generous white space. Photography of real families from the region.
-
-### 13C. Season Openers
-**Register:** B (Lifestyle).
-**Treatment:** Heritage feel. Cream or Camel base. Aviator Nation-style horizontal stripes acceptable. "See you at the field" or similar warm CTA.
-
-### 13D. Championships
-**Register:** A (Institutional) with heritage gold accents.
-**Treatment:** Heritage Badge prominent. Vintage Gold for awards and recognition. Restrained, ceremonial.
-
-### 13E. Seasonal Campaigns
-
-Keep campaign timing separate from evergreen brand rules. The June–July 2026 World Cup campaign window has passed. New seasonal briefs must state their active dates, audience, program, and call to action.
-
-**NATIONAL VERIFICATION REQUIRED — campaign rights:** Confirm permitted event references, partner assets, and usage rights for each campaign. Do not imply an official event affiliation without authorization.
+- **Recurring tournaments** can retain established badges and local traditions. Keep dates and host details easy to update.
+- **National Games** have historically used an identity developed by the host Section. Confirm current responsibilities, rights and approvals for each edition.
+- **Expos and NAGM** share a season, with NAGM as the governance capstone. AYSO Marketing creates the graphic treatment, including when Sections manage the Expos. Do not presume the same seasonal badge will return next year.
+- **Seasonal campaigns** may evolve without changing the core system. Strongly encourage optional adoption, especially registration. Offer ready-to-use, customizable and independent routes with an evergreen alternative. Verify dates, event permissions and partner rights for every campaign.
+- **Recognition** can be personal and understated. Let the name, role or achievement carry the message. Confirm permission before featuring anyone.
 
 ---
 
@@ -1064,7 +643,9 @@ Keep campaign timing separate from evergreen brand rules. The June–July 2026 W
 
 AYSO’s approved safeguarding and privacy policies govern all brand and product surfaces.
 
-**NATIONAL APPROVAL REQUIRED — proposed implementation requirements:** The consent storage, per-render checks, messaging defaults, location access, profile badges, and authenticated name-display rules below are draft product requirements, not a verified statement of existing AYSO systems or policy. Retain these protections in concept work pending review; do not infer permission to publish or expand access. National safeguarding, privacy, and product owners must reconcile them with current policy, media releases, access controls, and retention requirements before implementation.
+For marketing, verify the current consent, permitted audience, channels, term, photographer rights and any restrictions for each use. If permissions are uncertain, leave the image out. Keep private player information, individual schedules, releases and protected media out of public repositories and AI prompts.
+
+**Proposed product safeguards for review.** The following controls are design proposals. They describe neither a live system nor an authorization to share information. Retain the protections during design. Safeguarding, privacy and product owners must reconcile each with current policy, media releases, access controls and retention requirements before implementation.
 
 ### 14A. Photos of Minors
 - All photography of minors requires explicit guardian opt-in stored at the player level
@@ -1091,97 +672,51 @@ AYSO’s approved safeguarding and privacy policies govern all brand and product
 
 ---
 
-## 15. AI Designer Generation Rules
+## 15. AI-assisted work
 
-When generating creative for AYSO, follow this checklist:
+Apply the same standards in the visual guide, templates and [portable AI instructions](AI.md). Start with a supplied template when it meets the need. Make it easy for a volunteer to fill in local details. Ask only for facts needed for the next useful draft.
 
-### 15A. Pre-flight checks
-1. Identify the deliverable type and which Register (A or B) applies
-2. Identify if a regional context applies — if yes, apply regional accent within the Canvas system
-3. Identify if any element triggers a Remix request — if yes, flag for approval
-4. Check whether minors will appear in imagery — verify safeguarding rules from Section 14
+### 15A. Brief and draft
 
-### 15B. Logo selection
-- Classic ring-text Badge for the hero identity and institutional, formal, ceremonial, or heritage-merchandise contexts
-- Square Mark for high visibility, constrained reproduction, favicons, and graphic lockups; standalone letters are also permitted in the established arrangement
-- The classic hero and square treatment may coexist in the same experience
-- Never modify the letterforms inside the mark (unless using replacement artwork explicitly approved by National)
+1. Establish who the piece is for, what they should do, the community, current program name, language, format and verified local details. Keep unknown facts in brackets and ask for them together.
+2. Use the Blueprint, line hierarchy and editorial guide. Distinguish current practice, planning ideas and verified policy. Never promote an unapproved offer or treat a planned Hub feature as live.
+3. Select a verified file by use, surface and final size. Apply the spacing and legibility checks in Section 3. Reserve a space for missing artwork. Use a real authorized photo or a safe alternative from Section 7.
+4. Supply concise copy, layout guidance, accessible text alternatives and a short list of checks. Keep review notes separate. Explain limitations when a tool cannot open a link, inspect an image, apply superscript or export a file. A person verifies the result.
 
-### 15C. Color selection
-- Primary surface = Heritage Blue (Register A) or Navy (Register B)
-- Apply the Section 5F ranges; 60/20/10/10 is one valid foundation/breathing/accent/regional target. If no regional accent applies, return that share to the foundation or breathing room.
-- Verify no forbidden combinations (Section 5G)
+### 15B. Ready to share?
 
-### 15D. Typography
-- Roboto for all content (display, headlines, body, captions)
-- Space Mono for utility/labels only
-- Verify pairing rules and weight discipline (Section 6E)
+- Can families recognize AYSO, their community and the next step? Check logo choice, hierarchy, spacing, contrast, type and the actual output size.
+- Confirm spelling, facts, eligibility, dates, fees, contact, URLs and QR destination. Remove placeholders. Verify all text and have a fluent person check each non-English version.
+- Confirm image permissions, sponsor rights, credits and accessibility, including alt text or captions. Exclude private information.
+- Follow Section 4 for review. Routine work stays local. Send protected changes to AYSO Marketing.
 
-### 15E. Photography
-- Real families, not stock
-- Effort and imperfection visible
-- AYSO branding present on at least one subject
-- Warm grade for Register B, neutral for Register A
-- EPIC and diversity integrated, never siloed or tokenized
-- Safeguarding consent confirmed
+### 15C. Creative review by AYSO Marketing
 
-### 15F. Composition
-- One hero element
-- White space as structural device
-- Asymmetry preferred
-- Restraint as the brand's posture
+Ask whether the work shows credible soccer, helps parents imagine their family there and feels specific to AYSO. Review representation across the portfolio. For expressive work, use the **Sticker Test** (would someone display it?) and the **Logo-Off Test** (would it still feel like AYSO if the mark were covered during review?). Restore all required artwork before use.
 
-### 15G. Copy
-- Mobile-first
-- Match the audience to the program; center the player
-- Voice pillars active (warm/confident/honest/etc.)
-- No forbidden phrases (Section 10E)
-- Everyone Plays® is the mission and mantra
-- If listing the philosophies, use only the names and order in Section 1A; do not attach a quantity
-- Do not apply Prime-specific participation promises to every program
+## 16. Hard constraints
 
-### 15H. Final review
-- Does this feel like Saturday morning at an AYSO field?
-- Does the photography do the work?
-- Is the AYSO mark unmistakably present and properly applied?
-- Is the composition restrained enough to feel premium?
-- Would a real AYSO parent recognize themselves in this?
+1. Use AYSO in capitals. Preserve supplied marks, proportions and letterforms. Do not outline, distort, redraw, crop, retype or generate logos.
+2. Choose a legible file at actual size. Check the ring and registration symbol separately. Use the approved Horizontal AYSO only for an appropriate shallow space.
+3. No stock, generated or AI-altered depictions of children. Never depict unsafe participation. Verify permissions for real images, names and every distribution channel.
+4. Follow current privacy, safeguarding, uniform and program requirements. Never infer consent, selection rules, availability or an approval.
+5. Keep public communications nonpartisan and inclusive. Verify applicable requirements with policy owners. Avoid attacks on competitors, unsupported comparisons, implied endorsements and promises of elite outcomes.
+6. Keep sponsor choices appropriate to youth sports. Escalate uncertain rights or exceptions. Never use alcohol or gambling sponsorship in youth creative.
+7. Keep production masters, confidential information, private data and unapproved materials out of public packages and prompts.
 
-If the answer to any of these is no, regenerate with corrections.
+## 17. Quick reference
 
----
-
-## 16. Hard Constraints — Never Violate
-
-These are absolute. No prompt overrides them.
-
-1. **Never modify the AYSO letterforms** inside the mark. Any exception requires documented National approval and approved replacement artwork.
-2. **Never spell the brand any way other than AYSO** (one word, all caps).
-3. **Never use stock photography of children.** AYSO photography must be real or commissioned authentic imagery.
-4. **Never display a minor's photo, full name, or age** without verified guardian consent (Section 14).
-5. **Use current program names and descriptions** from Section 11 and the approved National program sources.
-6. **Never generate content that mocks, attacks, or names competitors.** AYSO posture is "we're for kids," never "against club."
-7. **Keep AYSO communications nonpartisan.** Do not treat inclusive representation or welcoming language as partisan activity. **NATIONAL VERIFICATION REQUIRED:** Cite the applicable political-activity and nondiscrimination policies for the final rule.
-8. **Never suggest AYSO is a pipeline to professional soccer** or college scholarships.
-9. **Never depict children unsafely** — no helmet-less risk imagery, no misrepresentation of supervision, no sponsorships that conflict with youth-sports values (alcohol, gambling, etc.).
-10. **Choose artwork that remains legible at the actual output size.** Use the square treatment for favicons and small-format applications. Confirm medium-specific minimum sizes; do not apply a blanket print minimum to digital icons.
-11. **Never replace photography with illustration** as the dominant hero. AYSO is a photography-first brand.
-
----
-
-## 17. Quick Reference — The Brand in One Page
-
-**WHO:** AYSO. American Youth Soccer Organization. Founded in 1964. 400K+ players, 90K+ volunteers, 40K+ teams, 500+ Regions; supplied reach figures, reporting period pending.
-**MISSION AND MANTRA:** Everyone Plays®.
-**THE PHILOSOPHIES:** Balanced teams; Open registration; Positive coaching; Good sportsmanship; Player development. Always list in this order. Never attach a quantity to “the philosophies.”
-**PATHWAY:** PLAY / PRIME / PERFORM. Prime is the consumer-facing name for the historical Core program.
-**WHAT:** Community soccer, player development, and opportunities to keep playing. Apply participation and selection claims to the specific program.
-**WHO IT'S FOR:** Players, parents, guardians, caregivers, volunteers, and communities. Address adult participants directly in adult-program materials.
-**HOW IT FEELS:** Saturday morning. Cut grass. Orange slices. The coach who knows your kid's name. Genuine, not polished.
-**LOOKS LIKE:** Classic ring-text Badge as the hero. Square Mark for high visibility and constrained formats. Standalone AY-over-SO letters permitted. Heritage Blue and Navy dominant. Camel and Cream for warmth. Real photography doing the heavy lifting. Roboto Black when shouting, Roboto Light when talking, Space Mono when labeling.
-**SOUNDS LIKE:** Wieden+Kennedy at their best. Patagonia conviction. Team USA institutional warmth. Confident, plainspoken, joyful, rooted, modern.
-**REFERENCE BRANDS:** Aviator Nation (lifestyle warmth) × Nike (production restraint).
-**THE TEST:** Does this feel like Saturday morning at an AYSO field? If yes, we're on. If no, start over.
+| Decision | Default |
+|---|---|
+| Mission | Everyone Plays<sup>®</sup> |
+| Invitation | Soccer Starts Here! |
+| Family recruitment | Lead with AYSO, the recognizable place and a clear action. Show quality, joy and soccer development. |
+| Marks | Traditional Badge first. Square at small sizes. Supplied Letters or Horizontal AYSO for their specific uses. |
+| Region | Keep existing badges. For new work, 25% minimum and 33% preferred Square width. AYSO Marketing reviews new and substantially redesigned Region badges. |
+| Color and type | Heritage Blue, Signal Red and Field White. Roboto for text, Space Mono for utility details. |
+| Current community program | Core. Check local names before drafting. |
+| Photography | Real and cleared. Players, coaches, referees, sideline and life away from the field. |
+| Final check | Human review for accuracy, accessibility, language, rights and working links. |
 
 ---
 
@@ -1203,6 +738,12 @@ These are absolute. No prompt overrides them.
   --ayso-grass:            #3D6B3E;
   --ayso-sunset-orange:    #E8602C;
   --ayso-washed-blue:      #6B8AA8;
+  --ayso-sky:              #418FDE;
+  --ayso-crimson:          #B52F26;
+  --ayso-cloud:            #B7CCE6;
+  --ayso-blush:            #FBEAEA;
+  --ayso-mist:             #D1D5DB;
+  --ayso-fog:              #6B7280;
 
   /* === COLOR — FUNCTIONAL / UI === */
   --status-success:        #2F7A3F;
@@ -1216,6 +757,16 @@ These are absolute. No prompt overrides them.
   --surface-card:          #FFFFFF;
   --surface-sunk:          #F2EDE4;
   --divider:               #D1D5DB;
+  --surface-info:          #B7CCE6;
+  --surface-feedback:      #FBEAEA;
+
+  /* Brand Hub only */
+  --hub-background:        linear-gradient(122deg, #103D75 2%, #1B5FA7 54%, #104279);
+  --hub-text:              var(--ayso-field-white);
+  --hub-action:            var(--ayso-signal-red);
+  --hub-action-text:       #FFFFFF;
+  --hub-section-rule:      5px solid #FFFFFF;
+  --hub-action-radius:     var(--radius-full);
 
   /* === SPACING === */
   --space-0:    0;
@@ -1255,86 +806,59 @@ These are absolute. No prompt overrides them.
   --text-h5:            18px / 24px;
   --text-body-lg:       18px / 28px;
   --text-body:          16px / 24px;
+  --text-body-strong:   16px / 24px;
   --text-small:         14px / 20px;
+  --text-data-lg:       32px / 36px;
+  --text-data:          16px / 20px;
   --text-micro:         12px / 16px;
 }
 ```
 
 ---
 
-## Appendix B — Document Structure Notes
+## Appendix B — Scope
 
-This document is the **AYSO Brand Design System**. It governs everything brand-facing: logo, color, type, photography, voice, marketing, apparel, regional identity, fan wear, events.
+The AYSO Brand Hub is the planned volunteer and professional resource. Its visual standard is the Logos page. See [BRAND-HUB.md](BRAND-HUB.md) for the design decisions, planned tools, launch checks and deferred work. Keep product requirements for registration, schedules and other operational systems separate. Verify product safeguards with their owners.
 
-A separate **AYSO Product Design System** governs digital product surfaces (the MyAYSO app, registration software, scheduling tools, coach/ref tools). The product system inherits color and type tokens from this document, then adds product-specific patterns: game cards, roster rows, schedule lists, form fields, motion guidelines, accessibility standards, and content patterns for dates/scores/names.
+## Appendix C — Decision status and sources
 
-Both documents must follow the same approved safeguarding and privacy policy. Synchronize Section 14 only after National review resolves the proposed implementation requirements.
+### Source order
 
----
+The final AYSO Blueprint controls belief, vision, mission, Our Philosophies and the role of Operational Guidelines. The earlier AYSO Mission Philosophies short descriptions inform explanations. Use the exact final vision in Section 1A. Verify governing text when quoting a bylaw. A draft FAQ, an old guide or a campaign example cannot override current policy.
 
+AYSO Marketing’s 2027 direction covers positioning, logo choices, the editorial guide, interface and review paths. The proposed family navigation remains a planning framework. The AYSO Reach graphic, girls’ soccer graphic and supplied participation context inform Section 1C. Keep their original qualifiers. Verify current reporting periods before publication.
 
-## Appendix C — Decision Status and Source Register
+### Review status
 
-### Established Direction
+| ID | Check | Owner |
+|---|---|---|
+| N01 | Use final Blueprint language for brand work. Verify adopted text for formal governance quotations. | Governance and communications |
+| N02 | Verify team formation methodology, Open Registration details and playing rules for each application. | Programs |
+| N03 | Verify statistics, scope, dates, partner references, historical firsts and comparisons. | Operations and partnerships |
+| N04 | Reconcile approved exports, including Square PNGs, registered variants and missing formats. Proof clear space, contrast, print, embroidery and template boundaries. | AYSO Marketing and production |
+| N05 | Verify print values, fonts, interaction states and accessibility against actual assets and surfaces. | Design and accessibility |
+| N06 | Verify any audience research claims and keep retention distinct from enrollment. | Research |
+| N07 | Retain current names pending program approval. Check local offerings and selection procedures. | Program owners |
+| N08 | Check uniform, equipment and merchandise requirements and exceptions. | Programs and production |
+| N09 | Confirm each campaign’s term, event rights, artwork and sponsor permissions. | AYSO Marketing and partnerships |
+| N10 | Reconcile the proposed Section 14 controls with current policies, systems and retention. | Safeguarding, privacy and product |
+| N11 | Verify nonpartisan and nondiscrimination language. | Governance |
+| N12 | Confirm release approval, version, effective date, distribution links, support contact and rollback plan. | AYSO Marketing |
 
-The supplied AYSO documents and stakeholder clarifications establish:
-- Belief: Communities are stronger when everyone plays soccer.
-- Vision: To develop youth through the beautiful game of soccer.
-- Mission and mantra: Everyone Plays®.
-- The philosophy names, ordering, and descriptions in Section 1A. Use “the philosophies” without attaching a quantity.
-- Classic hero, square, and standalone-letter use cases; square-as-playground exploration; preservation of the letterforms and AY-over-SO pattern.
-- The palette and typography already specified in Sections 5–6.
-- PLAY / PRIME / PERFORM; Prime is the preferred consumer-facing term for the historical Core program.
-- The supplied organization-wide and girls’ soccer figures, with their distinct populations and units.
-
-These decisions are established for this draft. Remaining verification concerns production details, substantiation, operational rules, or recordkeeping rather than reopening the supplied direction.
-
-### Review Status
-
-| ID | Status | Remaining action | Suggested owner |
-|---|---|---|---|
-| N01 | Wording resolved | Supplied documents establish belief, vision, and mission. Record adoption/effective dates and governing-document references when available; not a blocker to using the supplied wording. | National governance / communications |
-| N02 | Resolved | Supplied short descriptions replace the invented summaries and slogans. Supply the team-formation methodology URL before publishing that link. | National communications / programs |
-| N03 | Figures supplied; scope/timeframe verification remains | Add reporting period and definitions; retain age 11+ qualifiers and distinguish Regions from communities. Confirm approved partnership descriptions and substantiation for historical-first and leadership superlatives before public use. | National operations / partnerships / communications |
-| N04 | Logo direction resolved; production verification remains | Deliver authorized square and standalone-letter exports, confirm colorways, trademark treatment, minimum sizes by medium, clear space, shim details, and repeatable examples/limits for creative square treatments. Do not reopen the confirmed use cases. | National marketing / trademark owner |
-| N05 | Palette and typography defined; QA remains | Verify Pantone mappings and final production assets; check actual foreground/background combinations and reconcile any remaining conflicting color constraints. Record the transition from legacy guidelines; no new palette/typeface selection required. | National brand / accessibility / production |
-| N06 | Optional research gap | Current draft removes unsupported personas, gender assumptions, demographics, and competitor prices. No research approval is needed to keep those removals; substantiate claims only if reintroducing them. | National marketing / research |
-| N07 | Naming direction resolved; operational maintenance remains | Use PLAY / PRIME / PERFORM and Prime/Core interchangeability as specified. Keep program eligibility, selection procedures, playing rules, and availability accurate. | National program owners |
-| N08 | Open | Reconcile player uniform, program crest, equipment, and merchandise requirements; verify exceptions and production approval processes. | National marketing / programs |
-| N09 | Campaign-specific check | Confirm active campaign dates, event rights, and partner asset permissions for each brief; no evergreen campaign approval needed. | National marketing / partnerships |
-| N10 | Open | Reconcile proposed consent storage, permission checks, messaging defaults, location access, profile badges, name display, and retention with actual policy and systems. | National safeguarding / privacy / product |
-| N11 | Open | Verify nonpartisan and nondiscrimination wording against the governing policies. | National governance / communications |
-| N12 | Publication record remains open | Confirm owner, final approver, contact mailbox, version, effective date, and superseded standards before labeling the repository canonical. | National brand leadership |
-
-### Supplied Source Register
-
-The supplied documents are source material for organizational language and operational context. Their imperative sentences describe proposed or stated AYSO operating behaviors; they do not authorize changes to unrelated policy. The stakeholder’s request and explicit clarifications govern the edits.
-
-- **The AYSO Blueprint** (`The-AYSO-Blueprint_8.5x11-spread.docx`, supplied source document; controlled source not stored in this repository) — belief, shorter vision wording, mission, philosophy ordering, and supporting operational guidelines.
-- **AYSO Mission Philosophies short descriptions** (`AYSO-Mission_Philosophies_short-descriptions.docx`, supplied source document; controlled source not stored in this repository) — fuller vision wording, mission explanation, short organizational description, and philosophy descriptions. The team-formation link remains a placeholder.
-- AYSO Reach graphic supplied in chat — organization-wide figures transcribed in Section 1C.
-- Girls’ soccer graphic supplied in chat — 38K+ girls age 11+ and 5K+ coaches of girls’ teams.
-- Stakeholder clarification in this chat, November 2, 2026 — girls’ teams and communities context; girls’ soccer history, partnership and alumni examples; logo use cases; creative-square direction; palette/type clarification; and pathway naming.
-
-The supplied documents do not state formal adoption dates in the extracted body text. Do not invent an adoption date or treat file timestamps as governance approval.
+The registered full-color SVG named `ayso-badge-rwb-r-on-field-white.svg` contains a visible pure-white background fill. Verify it alongside the Field White and transparent variants before including it in a new kit. Do not change the source art or rely on the filename alone.
 
 ### External Reference Register
 
-Older public sources remain useful for operational checks and legacy-standard reconciliation. They do not override the supplied organizational wording or stakeholder-confirmed design and naming direction.
+Consult current governing and program sources for operational checks. The 2023 visual guide is historical context for this proposal.
 
 - [AYSO Reference Book and revision history](https://wiki.ayso.org/wiki/AYSO_Reference_Book) — governing-document updates and operational rules.
 - [AYSO Kickstart](https://ayso.org/kickstart/) — national age range and replacement of the earlier entry programs.
 - [Program directory](https://wiki.ayso.org/wiki/Category:Programs) and [Alliance guidance](https://wiki.ayso.org/wiki/Category:Alliance) — operational program details.
-- [Marketing resources](https://wiki.ayso.org/wiki/Category:Marketing) and [published Identity Standards Guide, effective January 2023](https://wiki.ayso.org/w/images/AYSO-Branding-Style-Guide_November-2022.pdf) — legacy standards to reconcile with the current direction.
+- [Marketing resources](https://wiki.ayso.org/wiki/Category:Marketing) — check current campaigns and distribution links.
 - [Authorized logo downloads](https://wiki.ayso.org/wiki/Download_Authorized_Logos) and [uniform specifications](https://wiki.ayso.org/wiki/Uniform_Specifications) — artwork distribution and program-specific production requirements.
 
 Record decisions, sources, restrictions, and dates when closing the remaining items. Review flags are internal and must not appear in public-facing creative.
 
 ---
 
-**End of AYSO Brand Design System v1.1 — proposed revision**
-**Maintained by:** AYSO National Brand Team
-**Update cadence:** Quarterly review, annual major revision
-**Contributions:** Open a PR or contact `brand@ayso.org`
-
-
+Maintained by AYSO Marketing. See [contribution guidance](CONTRIBUTING) and the [change history](CHANGELOG.md).
