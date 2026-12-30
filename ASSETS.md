@@ -18,7 +18,9 @@
 
 <img src="ayso-badge-rwb-r-on-field-white-512.png" width="156" alt="Traditional Badge with the registration symbol on Field White">
 
-Check the finished piece at its actual size. If the R reads clearly, use the registered Badge. If only the R gets lost, use the matching Badge without it. If the ring gets lost, switch to the [Square](#ayso-square).
+**Check the Badge at its final size.** Use the registered Badge when the R is readable. If the R is too small to read, choose the matching version without it. If the ring is hard to read, switch to the [Square](#ayso-square).
+
+**Check the surface outside the circle.** The <sup>®</sup> sits outside the disc. On both Field White on Black and White on Black, the symbol is dark. Use those registered versions on a light surface. On a dark surface, choose [Field White on transparent](ayso-badge-field-white-r-512.png) ([SVG](ayso-badge-field-white-r.svg)) so the symbol stays visible.
 
 | Treatment | With <sup>®</sup> | Without <sup>®</sup> |
 |---|---|---|
@@ -33,7 +35,7 @@ Check the finished piece at its actual size. If the R reads clearly, use the reg
 | Black on Field White | [PNG](ayso-badge-black-r-on-field-white-512.png) · [SVG](ayso-badge-black-r-on-field-white.svg) | [PNG](ayso-badge-black-on-field-white-512.png) · [SVG](ayso-badge-black-on-field-white.svg) |
 | Black on White | [PNG](ayso-badge-black-r-on-white-512.png) · [SVG](ayso-badge-black-r-on-white.svg) | [PNG](ayso-badge-black-on-white-512.png) · [SVG](ayso-badge-black-on-white.svg) |
 
-Field White (#F7F8FA) is the preferred light color. White (#FFFFFF) is the fallback. A backed Badge has a solid disc with transparent space outside it. The registration symbol sits outside the circle. Check its contrast against the final surface as well. A transparent Badge shows the surface through its open areas.
+Field White (#F7F8FA) is the preferred light color. White (#FFFFFF) is the fallback. A backed Badge has a solid disc with transparent space outside it. A transparent Badge shows the surface through its open areas.
 
 ## AYSO Square
 
